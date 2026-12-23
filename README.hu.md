@@ -53,6 +53,8 @@ A program megkérdezi, milyen Claude előfizetésed van, és ajánl egy méretet
 
 Ha most ismerkedsz ezzel, hagyd bepipálva a **Kezdő vagyok** sort: a csapatvezető így szakszavak nélkül beszél, egyszerre egy dolgot kérdez, és elmondja, hogyan próbálhatod ki, ami elkészült.
 
+A második pipával a csapatvezetőt a Claude appból is eléred, lásd [lent](#a-claude-appból-is).
+
 ### 6. Telepítés és indítás
 
 ![Az utolsó oldal az indítás előtt: mit telepít, és mi fog történni](images/hu/summary.png)
@@ -72,6 +74,12 @@ A csapat egy Herdr nevű program ablakában dolgozik. **A bal felső részbe ír
 - „Nézd át a játékomat, és mondd el röviden, mi van benne kész, és mi hiányzik.”
 
 A jó kérés kicsi, és azt írja le, mit szeretnél látni: „az ellenfél álljon meg, ha falhoz ér” jobban működik, mint „legyenek jobbak az ellenfelek”.
+
+### A Claude appból is
+
+Ha bekapcsolod a Remote Controlt (a varázslóban vagy a részletes beállításokban), a csapatvezetővel a Claude appban is beszélhetsz, a gépeden és a telefonodon, nem csak a Herdr ablakában. Nyisd meg az app Code részét, vagy böngészőben a [claude.ai/code](https://claude.ai/code) oldalt, és a listában válaszd a játékod nevét, amely `-lead` végződésű. A pontos nevet a program is kiírja.
+
+Claude előfizetés kell hozzá, API-kulccsal nem működik. A csapat a te gépeden dolgozik, ezért annak bekapcsolva kell maradnia.
 
 ## Mindennapi használat: a projekt lapja
 
@@ -174,6 +182,10 @@ Várd meg, amíg megújul, vagy dolgozz kisebb csapattal.
 ### Hogyan kapom meg az új verziót?
 
 Az exe szól, ha van új, és egy gombra lecseréli magát. A projekt lapján ezután felajánlja a csapat fájljainak frissítését is.
+
+### Egy csapattag elakadt
+
+Nem kell semmit leállítanod. Ha egy parancs beragad egy csapattagnál, a csapat magától megkéri, hogy nézze meg és állítsa le, és ha ez sem segít, szól a csapatvezetőnek. Régebbi projektnél ehhez nyomd meg a projekt lapján a **Csapat frissítése** gombot.
 
 ### Valami nem működik
 

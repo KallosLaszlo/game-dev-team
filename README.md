@@ -53,6 +53,8 @@ The program asks which Claude plan you have and suggests a size. A small team ca
 
 Leave **I am a beginner** ticked if you are new to this: the lead then talks without technical words, asks one thing at a time, and tells you how to try what is finished.
 
+With the second tick you reach the lead from the Claude app too, see [below](#from-the-claude-app-too).
+
 ### 6. Install and start
 
 ![The last page before the start: what will be installed and what will happen](images/en/summary.png)
@@ -72,6 +74,12 @@ Write as you would to a person. Some first sentences:
 - "Look through my game and tell me in short what is finished and what is missing."
 
 Good requests are small and say what you want to see: "the enemy should stop when it reaches a wall" works better than "make the enemies better".
+
+### From the Claude app too
+
+With Remote Control switched on (in the wizard or in the detailed settings) you can talk to the lead in the Claude app too, on your computer and on your phone, not only in the Herdr window. Open the Code part of the app, or [claude.ai/code](https://claude.ai/code) in a browser, and choose the name of your game that ends in `-lead`. The program shows the exact name.
+
+This needs a Claude subscription; it does not work with an API key. The team works on your computer, so that has to stay on.
 
 ## Every day: the page of your project
 
@@ -174,6 +182,10 @@ Wait until your plan renews, or work with a smaller team.
 ### How do I get the new version?
 
 The exe tells you when there is one and replaces itself at the press of a button. On the page of a project it then offers to update the files of the team too.
+
+### A team member is stuck
+
+You do not have to stop anything. When a command hangs, the team asks the member to look at it and stop it, and if that does not help, it tells the lead. In an older project, press **Update the team** on its page first.
 
 ### Something does not work
 
