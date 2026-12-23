@@ -17,7 +17,7 @@ You need no programming knowledge and no GitHub account to start: a wizard sets 
 ## What you need
 
 - Windows 10 or 11
-- your own **paid Claude plan** (Pro or Max; the free one does not work). Several agents work at the same time, so your usage runs out faster than in a chat.
+- your own **paid Claude plan** (Pro, Max or Ultra; the free one does not work). Several agents work at the same time, so your usage runs out faster than in a chat.
 - free disk space: every developer works on a copy of the project
 - a game engine. If you have none yet, the lead helps you choose one and tells you where to get it.
 
@@ -41,13 +41,29 @@ Windows shows a blue "Windows protected your PC" window the first time. Click **
 
 In an existing game the program finds the engine by itself. If you do not know yet, choose "I do not know yet": the lead asks what kind of game you want and helps you decide.
 
-### 4. Choose the size of the team
+### 4. Choose the model
+
+![The page where you choose the model: each one says how much it uses compared to Sonnet](images/en/model.png)
+
+The program asks which Claude plan you have, and then which model the team should work with. A smarter model uses up your limit faster:
+
+| Model | Usage compared to Sonnet | Good for |
+|---|---|---|
+| **Sonnet** | 1× | Enough for most tasks |
+| **Opus** | 2× | Hard bugs, big changes |
+| **Fable** | 4× | The hardest tasks. With Pro you pay for it separately; with Max and Ultra it can use up to half of the weekly limit |
+
+The numbers are the proportions of Anthropic's price list (December 2026); the program always reads the current list. The code searcher and the web searcher always stay on Haiku, which is enough for searching and uses much less.
+
+**If you choose Sonnet, it is still worth putting the lead on Opus.** The lead works out what you want, splits it into tasks and checks the finished work. When the lead is wrong, the others work in the wrong direction too. It is a single tick on the page, and only the lead uses more.
+
+### 5. Choose the size of the team
 
 ![The page where you choose the size of the team](images/en/size.png)
 
-The program asks which Claude plan you have and suggests a size. A small team can do the same as a big one, it just works on fewer things at once. You can change it at any time.
+The program suggests a size that fits your plan. A small team can do the same as a big one, it just works on fewer things at once. You can change it at any time.
 
-### 5. Say what else you need
+### 6. Say what else you need
 
 ![The page of the extras: beginner mode, short answers, Remote Control, code map, story, online part, documentation, 3D models, desktop icon](images/en/extras.png)
 
@@ -58,7 +74,7 @@ Leave **I am a beginner** ticked if you are new to this: the lead then talks wit
 
 There is also a tick for reaching the lead from the Claude app, see [below](#from-the-claude-app-too). The program installs Blender and connects it to the team, see [below](#blender-the-program-installs-and-connects-it).
 
-### 6. Install and start
+### 7. Install and start
 
 ![The last page before the start: what will be installed and what will happen](images/en/summary.png)
 
@@ -84,14 +100,28 @@ With Remote Control switched on (in the wizard or in the detailed settings) you 
 
 This needs a Claude subscription; it does not work with an API key. The team works on your computer, so that has to stay on.
 
+### Call your team
+
+In the Claude desktop app you can also talk to the team out loud:
+
+1. Start the team as usual.
+2. In the **Code** part of the Claude desktop app, open a new session **in the folder of your game**.
+3. Start a call in it and say what you want. For example: "How is the team doing?" or "Tell the lead that I want a double jump too."
+
+That session passes your wish on to the lead and tells you the answer. The lead still gives out the tasks, so nothing gets in each other's way. For anything that cannot be undone, the lead asks for your OK in its own window. The first time, Claude asks whether it may use the `game-team` skill: allow it. It works the same way in writing.
+
+Calls are a feature of the Claude app itself and still a beta, so you may not have them yet. In a project you already have, press **Update the team** first.
+
 ## Every day: the page of your project
 
-![The page of a project: start and stop, who works on what, saved states, and the live map of the code on the right](images/en/project.png)
+![The page of a project: start and stop, who works on what, how much of the Claude limits is used, the programs that start with the team, and the live map of the code on the right](images/en/project.png)
 
 Open the exe, choose "I want to open the team of a project", then your game. Here you can:
 
 - **start and stop** the team. The work is kept, and you go on from there next time.
 - see **who works on what**
+- see **how much each member has used**, and where your Claude limits stand, see [below](#how-much-has-the-team-used)
+- tick which **programs start together with the team**: the game engine, Blender, or any other
 - watch **the map of the code** on the right while the team works, see [below](#the-map-of-your-code)
 - **save** the game or **go back** to an earlier state
 - **connect Blender** to the team
@@ -100,9 +130,21 @@ Open the exe, choose "I want to open the team of a project", then your game. Her
 
 The icon on your desktop starts the team directly.
 
+## How much has the team used?
+
+The page of your project shows it under **Usage**:
+
+- **5-hour limit** and **weekly limit:** how much of your Claude plan is used up, and when it starts again. Everything you use Claude for counts, not only the team. Claude has no daily limit.
+- **Every member's share** of what the team has used today, so you see who needs the most.
+- **Memory:** how much a member keeps in mind right now. It is emptied for a new task.
+
+The numbers appear after the team's first answer. Claude tells the limits only with a subscription, not with an API key.
+
 ## The map of your code
 
-The right side of the project's page shows your game as a galaxy. Every star is a file, a class or a function, and the lines show how they belong together. When the team changes something, the picture redraws itself a little later. You can turn it and zoom in with the mouse.
+The right side of the project's page shows your game as a galaxy. Every star is a file, a class or a function, and the lines show how they belong together. When the team changes something, the picture redraws itself a little later. You can turn it and zoom in with the mouse. A click on a star shows only that part of the code; the button **Back to the whole map** (or the Esc key) leads back.
+
+The map shows the finished, merged code. What a developer is working on right now appears after merging. Above the map you see when the finished code changed last, and whose work is not on it yet.
 
 It is not only something to look at: the lead and the members ask the same map before they search. It tells them where a function is and what calls it, so they read fewer files and see what else a change touches.
 
@@ -231,7 +273,7 @@ If the picture does not appear in the window, press the button that opens it in 
 
 ### It says my usage has run out
 
-Wait until your plan renews, or work with a smaller team.
+Wait until your plan renews, or work with a smaller team. The page of your project shows [when the limit starts again](#how-much-has-the-team-used).
 
 ### How do I get the new version?
 

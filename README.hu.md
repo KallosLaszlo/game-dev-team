@@ -17,7 +17,7 @@ A kezdéshez nem kell programozni tudnod, és GitHub-fiók sem kell: egy varázs
 ## Mi kell hozzá
 
 - Windows 10 vagy 11
-- saját **fizetős Claude előfizetés** (Pro vagy Max; az ingyenessel nem működik). Egyszerre több ügynök dolgozik, ezért a keret gyorsabban fogy, mint csevegéskor.
+- saját **fizetős Claude előfizetés** (Pro, Max vagy Ultra; az ingyenessel nem működik). Egyszerre több ügynök dolgozik, ezért a keret gyorsabban fogy, mint csevegéskor.
 - szabad lemezhely: minden fejlesztő a projekt egy másolatán dolgozik
 - egy játékmotor. Ha még nincs, a csapatvezető segít választani, és megmondja, honnan töltsd le.
 
@@ -41,13 +41,29 @@ Első alkalommal a Windows egy kék figyelmeztető ablakot mutat. Kattints a **T
 
 Meglévő játéknál a program magától felismeri a motort. Ha még nem döntöttél, válaszd a „Még nem tudom” lehetőséget: a csapatvezető megkérdezi, milyen játékot szeretnél, és segít dönteni.
 
-### 4. Válaszd ki a csapat méretét
+### 4. Válassz modellt
+
+![A modell kiválasztása: mindegyik mellett ott van, mennyit fogyaszt a Sonnethez képest](images/hu/model.png)
+
+A program megkérdezi, milyen Claude előfizetésed van, aztán azt, hogy melyik modellel dolgozzon a csapat. Az okosabb modell gyorsabban fogyasztja a keretedet:
+
+| Modell | Fogyasztás a Sonnethez képest | Mire jó |
+|---|---|---|
+| **Sonnet** | 1× | A legtöbb feladathoz elég |
+| **Opus** | 2× | Nehéz hibák, nagy átalakítások |
+| **Fable** | 4× | A legnehezebb feladatok. Pro előfizetésnél külön kell fizetni érte, Max és Ultra előfizetésnél a heti keret legfeljebb feléig használható |
+
+Az arányok az Anthropic árlistájából valók (2026. december), a program mindig a friss listát olvassa. A kódkereső és a webkereső mindig Haiku marad: a kereséshez az is elég, és sokkal kevesebbet fogyaszt.
+
+**Ha Sonnetet választasz, a csapatvezetőt akkor is érdemes Opusra tenni.** Ő érti meg, mit szeretnél, ő bontja feladatokra, és ő ellenőrzi a kész munkát. Ha ő téved, a többiek is rossz irányba dolgoznak. Az oldalon egyetlen pipa, és csak az ő fogyasztása nő.
+
+### 5. Válaszd ki a csapat méretét
 
 ![A csapat méretének kiválasztása](images/hu/size.png)
 
-A program megkérdezi, milyen Claude előfizetésed van, és ajánl egy méretet. A kis csapat ugyanazt tudja, mint a nagy, csak kevesebb dolgon dolgozik egyszerre. Bármikor módosíthatod.
+A program az előfizetésedhez ajánl egy méretet. A kis csapat ugyanazt tudja, mint a nagy, csak kevesebb dolgon dolgozik egyszerre. Bármikor módosíthatod.
 
-### 5. Mondd meg, mi kell még
+### 6. Mondd meg, mi kell még
 
 ![Kiegészítők: kezdő mód, rövid válaszok, Remote Control, kódtérkép, történet, online rész, dokumentáció, 3D modellek, asztali ikon](images/hu/extras.png)
 
@@ -58,7 +74,7 @@ Ha most ismerkedsz ezzel, hagyd bepipálva a **Kezdő vagyok** sort: a csapatvez
 
 Külön pipával a csapatvezetőt a Claude appból is eléred, lásd [lent](#a-claude-appból-is). A Blendert a program telepíti és köti össze a csapattal, lásd [lent](#blender-a-program-telepíti-és-összeköti).
 
-### 6. Telepítés és indítás
+### 7. Telepítés és indítás
 
 ![Az utolsó oldal az indítás előtt: mit telepít, és mi fog történni](images/hu/summary.png)
 
@@ -84,14 +100,28 @@ Ha bekapcsolod a Remote Controlt (a varázslóban vagy a részletes beállítás
 
 Claude előfizetés kell hozzá, API-kulccsal nem működik. A csapat a te gépeden dolgozik, ezért annak bekapcsolva kell maradnia.
 
+### Hívd fel a csapatodat
+
+A Claude asztali appban élőszóban is beszélgethetsz a csapattal:
+
+1. Indítsd el a csapatot, ahogy szoktad.
+2. A Claude asztali app **Code** részében nyiss egy új beszélgetést **a játékod mappájában**.
+3. Indíts benne hívást, és mondd el, mit szeretnél. Például: „Hogy áll a csapat?” vagy „Mondd meg a csapatvezetőnek, hogy legyen dupla ugrás is.”
+
+Ez a beszélgetés átadja a kérésedet a csapatvezetőnek, és elmondja a válaszát. A feladatokat továbbra is a csapatvezető osztja ki, így nem akad össze semmi. Amit nem lehet visszacsinálni, azt a csapatvezető a saját ablakában kéri tőled jóváhagyásra. Az első alkalommal a Claude megkérdezi, használhatja-e a `game-team` skillt: engedélyezd. Írásban ugyanígy működik.
+
+A hívás a Claude app saját funkciója, még próbaváltozat, ezért nem biztos, hogy nálad már elérhető. Meglévő projektnél előbb nyomd meg a **Csapat frissítése** gombot.
+
 ## Mindennapi használat: a projekt lapja
 
-![Egy projekt lapja: indítás és leállítás, ki min dolgozik, mentések, jobb oldalt pedig a kód élő térképe](images/hu/project.png)
+![Egy projekt lapja: indítás és leállítás, ki min dolgozik, hol tart a Claude-keret, mi indul a csapattal, jobb oldalt pedig a kód élő térképe](images/hu/project.png)
 
 Nyisd meg az exét, válaszd a „Meglévő projektem csapatát nyitom meg” lehetőséget, aztán a játékodat. Itt:
 
 - **elindíthatod és leállíthatod** a csapatot. A munka megmarad, legközelebb onnan folytatjátok.
 - látod, **ki min dolgozik**
+- látod, **melyik csapattag mennyit fogyasztott**, és hol tart a Claude-kereted, lásd [lent](#mennyit-fogyasztott-a-csapat)
+- bepipálhatod, **mi induljon a csapattal együtt**: a játékmotor, a Blender vagy bármi más
 - jobb oldalt nézheted **a kód térképét**, miközben a csapat dolgozik, lásd [lent](#a-kódod-térképe)
 - **mentést** készíthetsz a játékról, vagy **visszaállhatsz** egy korábbi állapotra
 - **összekötheted a Blendert** a csapattal
@@ -100,9 +130,21 @@ Nyisd meg az exét, válaszd a „Meglévő projektem csapatát nyitom meg” le
 
 Az asztali ikon közvetlenül a csapatot indítja.
 
+## Mennyit fogyasztott a csapat?
+
+A projekt lapján a **Fogyasztás** résznél látod:
+
+- **5 órás keret** és **heti keret:** mennyit használtál el a Claude-előfizetésedből, és mikor újul meg. Ebbe minden Claude-használatod beleszámít, nem csak a csapaté. Napi keret a Claude-nál nincs.
+- **A csapattagok részesedése** a csapat mai fogyasztásából: látod, ki használja a legtöbbet.
+- **Memória:** mennyit tart éppen fejben egy csapattag. Új feladatnál kiürül.
+
+A számok a csapat első válasza után jelennek meg. A keretet a Claude csak előfizetésnél adja meg, API kulcsnál nem.
+
 ## A kódod térképe
 
-A projekt lapjának jobb oldala csillagrendszerként mutatja a játékodat. Minden csillag egy fájl, egy osztály vagy egy függvény, a vonalak pedig azt mutatják, mi mihez tartozik. Ha a csapat módosít valamit, a kép kicsivel később magától újrarajzolódik. Egérrel forgathatod és nagyíthatod.
+A projekt lapjának jobb oldala csillagrendszerként mutatja a játékodat. Minden csillag egy fájl, egy osztály vagy egy függvény, a vonalak pedig azt mutatják, mi mihez tartozik. Ha a csapat módosít valamit, a kép kicsivel később magától újrarajzolódik. Egérrel forgathatod és nagyíthatod. Ha egy csillagra kattintasz, csak az a része látszik a kódnak; a **Vissza a teljes térképre** gomb (vagy az Esc billentyű) visszavisz.
+
+A térkép a kész, összefésült kódot mutatja. Amin egy fejlesztő éppen dolgozik, az összefésülés után kerül rá. A térkép fölött látod, mikor változott utoljára a kész kód, és kinek a munkája nincs még rajta.
 
 Nem csak nézni való: a csapatvezető és a csapattagok ugyanezt a térképet kérdezik meg, mielőtt keresni kezdenek. Megmondja nekik, hol van egy függvény, és mi hívja, így kevesebb fájlt olvasnak el, és látják, mi mást érint egy módosítás.
 
@@ -231,7 +273,7 @@ Ha a kép nem jelenik meg az ablakban, a gombbal a böngészőben nyithatod meg.
 
 ### Azt írja, hogy elfogyott a keret
 
-Várd meg, amíg megújul, vagy dolgozz kisebb csapattal.
+Várd meg, amíg megújul, vagy dolgozz kisebb csapattal. A projekted lapja megmutatja, [mikor újul meg a keret](#mennyit-fogyasztott-a-csapat).
 
 ### Hogyan kapom meg az új verziót?
 
