@@ -1,52 +1,134 @@
 <img src="icon.png" width="96" alt="">
 
-# Game-dev-team
+# Game-dev-team: Claude Code csapat játékfejlesztéshez
 
 [English](README.md)
 
-[Claude Code](https://claude.com/claude-code) ügynökökből álló csapat, amely veled együtt fejleszti a játékodat, Windowson. Te a csapatvezetővel beszélsz; ő felosztja a munkát, és kiadja a fejlesztőknek, akik **egyszerre dolgoznak, mindegyik a saját git branchén**. A kész brancheket az összefésülő nézi át és olvasztja össze.
+[Claude Code](https://claude.com/claude-code) ügynökökből álló csapat, amely veled együtt fejleszti a játékodat, Windowson, Unreal Engine-ben, Unityben, Godotban vagy bármilyen más motorral. Te a saját szavaiddal leírod, mit szeretnél; a csapatvezető felosztja a munkát az egyszerre dolgozó fejlesztők között, és a kész részeket összerakja a játékodban.
+
+A kezdéshez nem kell programozni tudnod, és GitHub-fiók sem kell: egy varázsló mindent beállít, egyszerre egy kérdéssel.
 
 **[Game-dev-team.exe letöltése](https://github.com/KallosLaszlo/game-dev-team/releases/latest/download/Game-dev-team.exe)** · [összes verzió](https://github.com/KallosLaszlo/game-dev-team/releases)
 
-![A Game-dev-team.exe ablaka](window-en.png)
+![A kezdőlap: új játék, csapat egy meglévő játékhoz, vagy egy projekt megnyitása](images/hu/start.png)
+
+**Ezen az oldalon:** [Mi kell hozzá](#mi-kell-hozzá) · [Első indítás](#első-indítás-lépésről-lépésre) · [Beszélgetés a csapattal](#beszélgetés-a-csapattal) · [Mindennapi használat](#mindennapi-használat-a-projekt-lapja) · [Visszaállás](#valami-elromlott-állj-vissza) · [A csapat](#a-csapat) · [Haladóknak](#haladóknak) · [Kérdések](#kérdések)
 
 ## Mi kell hozzá
 
-- Windows 10 vagy 11 (WSL nem kell)
-- saját Claude előfizetés; egyszerre több session fut, ezért a keret gyorsabban fogy, mint eggyel
-- szabad lemezhely: minden saját branchen dolgozó csapattagnak teljes másolata van a projektről
+- Windows 10 vagy 11
+- saját **fizetős Claude előfizetés** (Pro vagy Max; az ingyenessel nem működik). Egyszerre több ügynök dolgozik, ezért a keret gyorsabban fogy, mint csevegéskor.
+- szabad lemezhely: minden fejlesztő a projekt egy másolatán dolgozik
+- egy játékmotor. Ha még nincs, a csapatvezető segít választani, és megmondja, honnan töltsd le.
 
-Bármilyen motorral működik (Unreal, Unity, Godot, saját...): a „Beállítások” oldalon adod meg.
+Minden mást (Git, Claude Code és néhány kisebb program) a varázsló telepít.
 
-## Első lépések
+## Első indítás, lépésről lépésre
 
-1. Indítsd el az exét. A Windows SmartScreen figyelmeztet, mert a fájl nincs aláírva: „További információ” → „Futtatás mindenképpen”.
-2. Válaszd ki a játékod mappáját. Ha még nem git repó, a program rákérdez, és csinál belőle egyet.
-3. A „Csapat” oldalon pipáld ki, kire van szükséged, és válassz modelleket.
-4. Nyomd meg a „Mentés és indítás” gombot. Ami hiányzik, azt telepíti: Git for Windows, jq, Claude Code, uv, Herdr. Ha még nem vagy bejelentkezve a Claude-ba, megnyílik hozzá egy ablak.
-5. A csapat a Herdr appban nyílik meg. Írd meg a csapatvezetőnek, mit szeretnél.
+### 1. Töltsd le és nyisd meg az exét
 
-Legközelebb elég a projekt mappájában a `team-start.cmd` vagy az asztali parancsikon. A `team-stop.cmd` leállítja a csapatot; a munka megmarad.
+Első alkalommal a Windows egy kék figyelmeztető ablakot mutat. Kattints a **További információ**, majd a **Futtatás mindenképpen** gombra. [Miért figyelmeztet?](#miért-figyelmeztet-a-windows)
+
+### 2. Mondd meg, mit szeretnél
+
+- **Új játékot kezdek:** beírsz egy nevet, és a program készít neki egy mappát.
+- **Van már játékom, csapatot kérek hozzá:** kiválasztod azt a mappát, amelyet a játékmotor megnyit.
+- **Meglévő projektem csapatát nyitom meg:** későbbre, amikor már be van állítva a csapat.
+
+### 3. Válassz játékmotort
+
+![A játékmotor kiválasztása](images/hu/engine.png)
+
+Meglévő játéknál a program magától felismeri a motort. Ha még nem döntöttél, válaszd a „Még nem tudom” lehetőséget: a csapatvezető megkérdezi, milyen játékot szeretnél, és segít dönteni.
+
+### 4. Válaszd ki a csapat méretét
+
+![A csapat méretének kiválasztása](images/hu/size.png)
+
+A program megkérdezi, milyen Claude előfizetésed van, és ajánl egy méretet. A kis csapat ugyanazt tudja, mint a nagy, csak kevesebb dolgon dolgozik egyszerre. Bármikor módosíthatod.
+
+### 5. Mondd meg, mi kell még
+
+![Kiegészítők: kezdő mód, történet, online rész, dokumentáció, 3D modellek, asztali ikon](images/hu/extras.png)
+
+Ha most ismerkedsz ezzel, hagyd bepipálva a **Kezdő vagyok** sort: a csapatvezető így szakszavak nélkül beszél, egyszerre egy dolgot kérdez, és elmondja, hogyan próbálhatod ki, ami elkészült.
+
+### 6. Telepítés és indítás
+
+![Az utolsó oldal az indítás előtt: mit telepít, és mi fog történni](images/hu/summary.png)
+
+Ez az oldal pontosan leírja, mi fog történni. A telepítés néhány perc. Ha még nem vagy bejelentkezve a Claude-ba, megnyílik hozzá egy ablak.
+
+## Beszélgetés a csapattal
+
+![Most mit csináljak: hova írj, és kimásolható mondatok](images/hu/now.png)
+
+A csapat egy Herdr nevű program ablakában dolgozik. **A bal felső részbe írj**, ott van a csapatvezető. A többi részben a többiek munkáját látod, nekik nem kell írnod.
+
+Úgy írj, mintha egy embernek írnál. Néhány első mondat:
+
+- „Csináljunk egy egyszerű platformjátékot: egy figura fut, ugrik, és érméket gyűjt.”
+- „Szeretnék egy játékot, de még nem tudom, milyet. Kérdezz, és adj három ötletet!”
+- „Nézd át a játékomat, és mondd el röviden, mi van benne kész, és mi hiányzik.”
+
+A jó kérés kicsi, és azt írja le, mit szeretnél látni: „az ellenfél álljon meg, ha falhoz ér” jobban működik, mint „legyenek jobbak az ellenfelek”.
+
+## Mindennapi használat: a projekt lapja
+
+![Egy projekt lapja: indítás és leállítás, ki min dolgozik, mentések](images/hu/project.png)
+
+Nyisd meg az exét, válaszd a „Meglévő projektem csapatát nyitom meg” lehetőséget, aztán a játékodat. Itt:
+
+- **elindíthatod és leállíthatod** a csapatot. A munka megmarad, legközelebb onnan folytatjátok.
+- látod, **ki min dolgozik**
+- **mentést** készíthetsz a játékról, vagy **visszaállhatsz** egy korábbi állapotra
+- megnyithatod a **részletes beállításokat**
+- **hibajelentést** készíthetsz, ha segítség kell
+
+Az asztali ikon közvetlenül a csapatot indítja.
+
+## Valami elromlott? Állj vissza
+
+A program a csapat minden indításakor elmenti a játékod állapotát, és akkor is, amikor megnyomod a **Mentés most** gombot. Ha valami félresikerült:
+
+1. Zárd be a játékmotort.
+2. Válassz egy mentést a listából, például a tegnap estit.
+3. Nyomd meg a **Visszaállás a kijelölt mentésre** gombot.
+
+A mostani állapotot a program előbb elmenti, így ezt is vissza tudod csinálni. Minden mentés a gépeden marad. Amit a játékmotor magától újra elkészít (gyorsítótárak, buildek), az nincs benne.
 
 ## A csapat
 
-| Csapattag | Feladata |
-|---|---|
-| Csapatvezető | veled beszél, tervez, kiosztja és ellenőrzi a munkát |
-| Fejlesztők | játékmenet, AI, UI, eszközök; többen párhuzamosan, a csapatvezető újat is kérhet |
-| Backend | szerver oldal, hálózat, adatbázis |
-| Összefésülő | átnézi és összevonja a kész brancheket, javítja a konfliktusokat |
-| Blender | 3D modelleket szerkeszt a futó Blenderben |
-| Tripo | új 3D modelleket generál a Tripo Studio fiókoddal |
-| Dokumentáló | a kész munkákból írja a projekt dokumentációját |
-| Tesztelő, történetíró, játéktervező | a háttérben futnak, amikor a csapatvezetőnek kellenek |
-| Kódkereső, webkereső | gyors keresések a többieknek |
+| Csapattag | Feladata | Kicsi | Közepes | Teljes |
+|---|---|:-:|:-:|:-:|
+| Csapatvezető | veled beszél, tervez, kiosztja és ellenőrzi a munkát | ✓ | ✓ | ✓ |
+| Fejlesztők | játékmenet, AI, UI, eszközök; egyszerre dolgoznak | 1 | 2 | 2 |
+| Összefésülő | összerakja a kész részeket, javítja az ütközéseket | | ✓ | ✓ |
+| Tesztelő, játéktervező | a háttérben dolgoznak, amikor a csapatvezetőnek kellenek | | ✓ | ✓ |
+| Történetíró | világ, küldetések, párbeszédek | | | ✓ |
+| Backend | szerver oldal, hálózat, adatbázis | | | ✓ |
+| Dokumentáló | leírja, hogyan működik a játék | | | ✓ |
+| Tripo | új 3D modelleket generál a Tripo Studio fiókoddal | külön | külön | külön |
+| Blender | 3D modelleket szerkeszt a futó Blenderben | külön | külön | külön |
 
-Csak a csapatvezető és a két kereső kötelező, bárki mást kihagyhatsz. Az „+ Új csapattag...” gombbal sajátot is kitalálhatsz, például egy story line felelőst: megadod a nevét és egy-két mondatban a feladatát, a részletes leírást pedig megírja a Claude Code.
+A kis csapatban a csapatvezető rakja össze a kész részeket. Két segéd mindig van, ők gyorsan keresnek a kódban és a weben.
 
-A modellek listája az ablak minden megnyitásakor frissül. A „legújabb” mindig a család legújabb modellje: ha kijön egy új, nyisd meg újra az exét, és ments.
+### A csapat módosítása
 
-## Hasznos parancsok
+![Részletes beállítások: csapattagok, modellek, fejlesztők száma](images/hu/settings.png)
+
+A **részletes beállításokban** kipipálod, kire van szükséged, és kiválasztod a modelleket meg a fejlesztők számát. Az „+ Új csapattag...” gombbal sajátot is kitalálhatsz, például egy story line felelőst: megadod a nevét és egy-két mondatban a feladatát, a részletes leírást pedig megírja a Claude Code.
+
+A „legújabb” mindig a család legújabb modellje: ha kijön egy új, nyisd meg újra a részletes beállításokat, és ments.
+
+### 3D modellek
+
+- **Tripo:** megnyílik egy ablak, ahol bejelentkezel a Tripo Studióba; API kulcs nem kell. A modellek generálása a Tripo kreditjeidet fogyasztja.
+- **Blender:** a Blenderben Preferences → Get Extensions → Repositories, add hozzá a `https://lab.blender.org/` címet, majd telepítsd és kapcsold be az MCP add-ont. A Blendernek futnia kell, amikor a Blender csapattag feladatot kap.
+
+## Haladóknak
+
+Minden fejlesztő a saját git branchén, saját worktree-ben dolgozik; a kész brancheket az összefésülő (vagy a csapatvezető) olvasztja be a tiédbe. A GitHubra semmi nem kerül fel, hacsak be nem kapcsolod. Minden beállítás a projekted `.claude/team/team.conf` fájljában van.
 
 PowerShellben, a projekt mappájában:
 
@@ -58,23 +140,47 @@ PowerShellben, a projekt mappájában:
 | `.\team.cmd wt` | a branchek állapota |
 | `.\team.cmd add` | még egy fejlesztő |
 | `.\team.cmd restart blender` | egy csapattag újraindítása (a nyitott feladatát eldobja) |
+| `.\team.cmd save "a nagy változás előtt"` | elmenti a projekt állapotát |
+| `.\team.cmd saves` / `.\team.cmd restore <azonosító>` | kilistázza a mentéseket / visszaáll az egyikre (leállított csapatnál) |
 
-## 3D modellek
+A mentések git commitok a `refs/team-save/` alatt, a branchekben nem látszanak. A visszaállás új commitot készít, így az előzményekből semmi nem vész el.
 
-- **Blender:** a Blenderben Preferences → Get Extensions → Repositories, add hozzá a `https://lab.blender.org/` címet, majd telepítsd és kapcsold be az MCP add-ont. A Blendernek futnia kell, amikor a Blender csapattag feladatot kap.
-- **Tripo:** pipáld ki a „Csapat” oldalon. Megnyílik egy ablak, ahol bejelentkezel a Tripo Studióba; API kulcs nem kell. A modellek generálása a Tripo kreditjeidet fogyasztja.
+## Kérdések
 
-## Jó tudni
+### Miért figyelmeztet a Windows?
 
-- **Engedélyek:** a csapattagok a Claude Code auto módjában dolgoznak, tehát nem kérdeznek rá minden fájl szerkesztésére és minden parancsra. Olyan projekten használd, ami verziókezelés alatt van.
-- **A munkád a gépeden marad:** a branchek nem kerülnek fel a GitHubra, hacsak be nem kapcsolod.
-- **Bináris fájlokat** (.blend, .uasset, képek) nem lehet összefésülni: egy ilyen fájlt egyszerre csak egy csapattag kapjon.
-- **Frissítés:** az exe szól, ha van új verzió, és egy gombra lecseréli magát. Egy meglévő projekt akkor kapja meg az újat, amikor újra elmented.
-- **Beállítások:** minden a projekted `.claude/team/team.conf` fájljában van.
-- **Valami nem működik?** A napló: `%LOCALAPPDATA%\claude-herder-team\setup.log`. [Nyiss egy issue-t](https://github.com/KallosLaszlo/game-dev-team/issues), és írd le, mi történt; mielőtt csatolod a naplót, nézd át, mert a géped mappanevei benne vannak.
+Mert az exe nincs digitálisan aláírva. A Windows által ismert aláíráshoz fizetős tanúsítvány kell, ez pedig egy ingyenes program. A figyelmeztetés nem azt jelenti, hogy bármit talált a fájlban.
 
-Ebben a repóban csak a kész exék vannak, a forrás nem. Nem hivatalos Anthropic termék.
+Ellenőrizheted, hogy az eredeti fájl van-e nálad: a [kiadások oldalán](https://github.com/KallosLaszlo/game-dev-team/releases) minden fájl mellett ott van az SHA-256 ellenőrző összege. PowerShellben, a letöltött fájl mappájában:
+
+```powershell
+Get-FileHash .\Game-dev-team.exe
+```
+
+A két értéknek egyeznie kell. Csak erről az oldalról töltsd le az exét. Amikor a program frissíti magát, ezt az ellenőrzést magától elvégzi.
+
+### Mit tehet a csapat a gépemen?
+
+A csapattagok a projekted mappájában fájlokat módosítanak és parancsokat futtatnak anélkül, hogy mindegyiknél megkérdeznének (ez a Claude Code auto módja). A játéknak adj saját mappát, és ami fontos, abból tarts máshol is másolatot.
+
+### Felkerül valahova a játékom?
+
+Maga a program semmit nem tölt fel. Az ügynökök Claude Code sessionök, tehát amit a projektedből elolvasnak, az eljut az Anthropichoz, mint a Claude Code bármilyen használatakor.
+
+### Azt írja, hogy elfogyott a keret
+
+Várd meg, amíg megújul, vagy dolgozz kisebb csapattal.
+
+### Hogyan kapom meg az új verziót?
+
+Az exe szól, ha van új, és egy gombra lecseréli magát. A projekt lapján ezután felajánlja a csapat fájljainak frissítését is.
+
+### Valami nem működik
+
+Nyisd meg a projekted lapját, és nyomd meg a **Hibajelentés készítése** gombot. Egy szövegfájlt tesz az asztalodra a verziókkal, a beállításokkal és a napló végével. Nem küldi el sehova; a Windows-felhasználóneved, az e-mail címek és a jelszónak látszó részek helyén jelölés van, de nézd át, mielőtt megosztod. Utána [nyiss egy issue-t](https://github.com/KallosLaszlo/game-dev-team/issues/new), és húzd bele a fájlt.
 
 ---
+
+Ebben a repóban csak a kész exék vannak, a forrás nem. Nem hivatalos Anthropic termék.
 
 Készítette: Kallós László · Ha tetszik, támogathatsz: [Ko-fi](https://ko-fi.com/laszlokallos) · [GitHub Sponsors](https://github.com/sponsors/KallosLaszlo)

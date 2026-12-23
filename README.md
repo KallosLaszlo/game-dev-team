@@ -4,49 +4,131 @@
 
 [Magyar leírás](README.hu.md)
 
-A multi-agent team of [Claude Code](https://claude.com/claude-code) AI agents that develops your game with you, on Windows, in Unreal Engine, Unity, Godot or any other engine. You talk to the lead; it splits the work and hands it to developers who work **at the same time, each on its own git branch**. A merger reviews the finished branches and puts them together.
+A multi-agent team of [Claude Code](https://claude.com/claude-code) AI agents that develops your game with you, on Windows, in Unreal Engine, Unity, Godot or any other engine. You say what you want in your own words; the lead splits the work and hands it to developers who work at the same time, and puts the finished parts together in your game.
+
+You need no programming knowledge and no GitHub account to start: a wizard sets everything up, one question at a time.
 
 **[Download Game-dev-team.exe](https://github.com/KallosLaszlo/game-dev-team/releases/latest/download/Game-dev-team.exe)** · [all versions](https://github.com/KallosLaszlo/game-dev-team/releases)
 
-![The window of Game-dev-team.exe](window-en.png)
+![The start page: new game, a team for a game you already have, or open a project](images/en/start.png)
+
+**On this page:** [What you need](#what-you-need) · [First start](#first-start-step-by-step) · [Talking to the team](#talking-to-the-team) · [Every day](#every-day-the-page-of-your-project) · [Going back](#something-broke-go-back) · [The team](#the-team) · [For advanced users](#for-advanced-users) · [Questions](#questions)
 
 ## What you need
 
-- Windows 10 or 11 (no WSL)
-- your own Claude subscription; several sessions run at the same time, so your usage runs out faster than with one
-- free disk space: every member with its own branch has a full copy of the project
+- Windows 10 or 11
+- your own **paid Claude plan** (Pro or Max; the free one does not work). Several agents work at the same time, so your usage runs out faster than in a chat.
+- free disk space: every developer works on a copy of the project
+- a game engine. If you have none yet, the lead helps you choose one and tells you where to get it.
 
-The team is not tied to an engine: you name yours on the "Settings" page.
+Everything else (Git, Claude Code and a few small programs) is installed by the wizard.
 
-## Getting started
+## First start, step by step
 
-1. Start the exe. Windows SmartScreen warns because the file is not signed: "More info" → "Run anyway".
-2. Choose the folder of your game project. If it is not a git repo yet, the program asks and makes one.
-3. On the "Team" page tick the members you need and choose their models.
-4. Press "Save and start". What is missing gets installed: Git for Windows, jq, Claude Code, uv, Herdr. If you are not signed in to Claude yet, a window opens for it.
-5. The team opens in the Herdr app. Write to the lead what you want to build.
+### 1. Download and open the exe
 
-Next time `team-start.cmd` in the project folder or the desktop shortcut is enough. `team-stop.cmd` stops the team; the work is kept.
+Windows shows a blue "Windows protected your PC" window the first time. Click **More info**, then **Run anyway**. [Why does it do that?](#why-does-windows-warn-me)
+
+### 2. Say what you want to do
+
+- **I am starting a new game:** you type a name, and the program makes a folder for it.
+- **I already have a game and want a team for it:** you choose the folder that your game engine opens.
+- **I want to open the team of a project:** for later, when a team is already set up.
+
+### 3. Choose the engine
+
+![The page where you choose the game engine](images/en/engine.png)
+
+In an existing game the program finds the engine by itself. If you do not know yet, choose "I do not know yet": the lead asks what kind of game you want and helps you decide.
+
+### 4. Choose the size of the team
+
+![The page where you choose the size of the team](images/en/size.png)
+
+The program asks which Claude plan you have and suggests a size. A small team can do the same as a big one, it just works on fewer things at once. You can change it at any time.
+
+### 5. Say what else you need
+
+![The page of the extras: beginner mode, story, online part, documentation, 3D models, desktop icon](images/en/extras.png)
+
+Leave **I am a beginner** ticked if you are new to this: the lead then talks without technical words, asks one thing at a time, and tells you how to try what is finished.
+
+### 6. Install and start
+
+![The last page before the start: what will be installed and what will happen](images/en/summary.png)
+
+This page tells you exactly what will happen. The setup takes a few minutes. If you are not signed in to Claude yet, a window opens for it.
+
+## Talking to the team
+
+![What do I do now: where to write, and sentences to copy](images/en/now.png)
+
+The team works in the window of a program called Herdr. **Write into the upper left part**, the lead is there. The other parts show the others at work; you do not have to write to them.
+
+Write as you would to a person. Some first sentences:
+
+- "Let's make a simple platform game: a character runs, jumps and collects coins."
+- "I want to make a game but do not know what kind yet. Ask me questions and give me three ideas!"
+- "Look through my game and tell me in short what is finished and what is missing."
+
+Good requests are small and say what you want to see: "the enemy should stop when it reaches a wall" works better than "make the enemies better".
+
+## Every day: the page of your project
+
+![The page of a project: start and stop, who works on what, saved states](images/en/project.png)
+
+Open the exe, choose "I want to open the team of a project", then your game. Here you can:
+
+- **start and stop** the team. The work is kept, and you go on from there next time.
+- see **who works on what**
+- **save** the game or **go back** to an earlier state
+- open the **detailed settings**
+- make an **error report** if you need help
+
+The icon on your desktop starts the team directly.
+
+## Something broke? Go back
+
+The program saves the state of your game every time the team starts, and whenever you press **Save now**. If something went wrong:
+
+1. Close the game engine.
+2. Choose a saved state in the list, for example the one from yesterday evening.
+3. Press **Go back to the selected state**.
+
+The present state is saved first, so you can undo this too. All saved states stay on your computer. What your engine makes again by itself (caches, builds) is not part of them.
 
 ## The team
 
-| Member | Job |
-|---|---|
-| Lead | talks to you, plans, hands out and checks the work |
-| Developers | gameplay, AI, UI, tools; several of them in parallel, the lead can ask for more |
-| Backend | server side, network, database |
-| Merger | reviews and merges the finished branches, fixes conflicts |
-| Blender | edits 3D models in a running Blender |
-| Tripo | generates new 3D models with your Tripo Studio account |
-| Documentation | writes the documentation of the project from the finished work |
-| Tester, story writer, game designer | run in the background when the lead needs them |
-| Code search, web search | quick lookups for the others |
+| Member | Job | Small | Medium | Full |
+|---|---|:-:|:-:|:-:|
+| Lead | talks to you, plans, hands out and checks the work | ✓ | ✓ | ✓ |
+| Developers | gameplay, AI, UI, tools; they work at the same time | 1 | 2 | 2 |
+| Merger | puts the finished parts together and fixes conflicts | | ✓ | ✓ |
+| Tester, game designer | work in the background when the lead needs them | | ✓ | ✓ |
+| Story writer | world, quests, dialogue | | | ✓ |
+| Backend | server side, network, database | | | ✓ |
+| Documentation | writes down how the game works | | | ✓ |
+| Tripo | generates new 3D models with your Tripo Studio account | extra | extra | extra |
+| Blender | edits 3D models in a running Blender | extra | extra | extra |
 
-Only the lead and the two searchers are fixed, you can leave out anybody else. With "+ New member..." you can make up your own, for example somebody for the story line: give a name and one or two sentences about the job, and Claude Code writes the detailed description.
+In the small team the lead puts the finished parts together. Two helpers for quick searches in the code and on the web are always there.
 
-The list of models is refreshed every time the window opens. "Newest" always means the newest model of the family: when a new one comes out, open the exe again and save.
+### Changing the team
 
-## Useful commands
+![The detailed settings: members, models, number of developers](images/en/settings.png)
+
+In the **detailed settings** you tick the members you need, choose their models and the number of developers. With "+ New member..." you can make up your own, for example somebody for the story line: give a name and one or two sentences about the job, and Claude Code writes the detailed description.
+
+"Newest" always means the newest model of the family: when a new one comes out, open the detailed settings again and save.
+
+### 3D models
+
+- **Tripo:** a window opens where you sign in to Tripo Studio; no API key is needed. Generating models spends your Tripo credits.
+- **Blender:** in Blender open Preferences → Get Extensions → Repositories, add `https://lab.blender.org/`, then install and enable the MCP add-on. Blender has to be running when the Blender member gets a task.
+
+## For advanced users
+
+Every developer works on their own git branch in their own worktree; the merger (or the lead) merges the finished branches into yours. Nothing is pushed to GitHub unless you turn it on. All settings are in `.claude/team/team.conf` in your project.
 
 In PowerShell, in the folder of the project:
 
@@ -58,23 +140,47 @@ In PowerShell, in the folder of the project:
 | `.\team.cmd wt` | state of the branches |
 | `.\team.cmd add` | one more developer |
 | `.\team.cmd restart blender` | restarts one member (its open task is dropped) |
+| `.\team.cmd save "before the big change"` | saves the state of the project |
+| `.\team.cmd saves` / `.\team.cmd restore <id>` | lists the saved states / goes back to one (with the team stopped) |
 
-## 3D models
+Saved states are git commits under `refs/team-save/`: they do not show up in your branches. Going back makes a new commit, so no history is lost.
 
-- **Blender:** in Blender open Preferences → Get Extensions → Repositories, add `https://lab.blender.org/`, then install and enable the MCP add-on. Blender has to be running when the Blender member gets a task.
-- **Tripo:** tick it on the "Team" page. A window opens where you sign in to Tripo Studio; no API key is needed. Generating models spends your Tripo credits.
+## Questions
 
-## Good to know
+### Why does Windows warn me?
 
-- **Permissions:** the members work in Claude Code's auto mode, so they edit files and run commands in your project without asking about each one. Use it on a project that is under version control.
-- **Your work stays on your computer:** the branches are not pushed to GitHub unless you turn it on.
-- **Binary files** (.blend, .uasset, images) cannot be merged: give one such file to one member at a time.
-- **Updates:** the exe tells you when there is a new version and replaces itself at the press of a button. An existing project gets the new version when you save it again.
-- **Settings:** everything is in `.claude/team/team.conf` in your project.
-- **Something went wrong?** The log is `%LOCALAPPDATA%\claude-herder-team\setup.log`. Please [open an issue](https://github.com/KallosLaszlo/game-dev-team/issues) and describe what happened; look through the log before you attach it, it contains folder names from your computer.
+Because the exe is not digitally signed. A signature that Windows knows needs a paid certificate, and this is a free program. The warning does not mean that something was found in the file.
 
-This repo holds only the finished exe files, not the source. It is not an official Anthropic product.
+You can check that you have the original file: every file on the [releases page](https://github.com/KallosLaszlo/game-dev-team/releases) has its SHA-256 checksum next to it. In PowerShell, in the folder of the downloaded file:
+
+```powershell
+Get-FileHash .\Game-dev-team.exe
+```
+
+The two values have to be the same. Download the exe only from this page. When the program updates itself, it does this check on its own.
+
+### What may the team do on my computer?
+
+The members change files and run commands in the folder of your project without asking about each one (Claude Code's auto mode). Give the game a folder of its own, and keep a copy of anything important somewhere else too.
+
+### Is my game uploaded anywhere?
+
+The program itself uploads nothing. The agents are Claude Code sessions, so what they read of your project goes to Anthropic, as with any use of Claude Code.
+
+### It says my usage has run out
+
+Wait until your plan renews, or work with a smaller team.
+
+### How do I get the new version?
+
+The exe tells you when there is one and replaces itself at the press of a button. On the page of a project it then offers to update the files of the team too.
+
+### Something does not work
+
+Open the page of your project and press **Make an error report**. It puts a text file on your desktop with versions, settings and the last log lines. It is not sent anywhere; your Windows user name, e-mail addresses and what looks like a password are masked, but read it before you share it. Then [open an issue](https://github.com/KallosLaszlo/game-dev-team/issues/new) and drag the file into it.
 
 ---
+
+This repo holds only the finished exe files, not the source. It is not an official Anthropic product.
 
 Made by Kallós László · If you like it: [Ko-fi](https://ko-fi.com/laszlokallos) · [GitHub Sponsors](https://github.com/sponsors/KallosLaszlo)
