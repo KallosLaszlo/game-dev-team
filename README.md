@@ -130,6 +130,8 @@ In the **detailed settings** you tick the members you need, choose their models 
 
 "Newest" always means the newest model of the family: when a new one comes out, open the detailed settings again and save.
 
+**You can change the team while it runs.** After "Save and start" only the members the change concerns start again. A member that is working finishes its task and changes with the next one. The lead changes when nobody has a task, and your conversation is kept. If you have to wait for that, the page of the project shows a note and a button.
+
 ### 3D models
 
 - **Tripo:** a window opens where you sign in to Tripo Studio; no API key is needed. Generating models spends your Tripo credits.
@@ -211,7 +213,7 @@ Wait until your plan renews, or work with a smaller team.
 
 ### How do I get the new version?
 
-The exe tells you when there is one and replaces itself at the press of a button. On the page of a project it then offers to update the files of the team too.
+The exe tells you when there is one and replaces itself at the press of a button. On the page of a project it then offers to update the files of the team too. You do not have to stop a running team for that.
 
 ### A team member is stuck
 

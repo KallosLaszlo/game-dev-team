@@ -130,6 +130,8 @@ A **részletes beállításokban** kipipálod, kire van szükséged, és kivála
 
 A „legújabb” mindig a család legújabb modellje: ha kijön egy új, nyisd meg újra a részletes beállításokat, és ments.
 
+**Akkor is módosíthatsz, amikor a csapat fut.** A „Mentés és indítás” gomb után csak azok a csapattagok indulnak újra, akiket a változás érint. Aki épp dolgozik, befejezi a feladatát, és a következőnél vált át. A csapatvezető akkor vált át, amikor senkinek nincs feladata, és a beszélgetésed megmarad. Ha rá várni kell, a projekt lapján egy üzenet és egy gomb jelzi.
+
 ### 3D modellek
 
 - **Tripo:** megnyílik egy ablak, ahol bejelentkezel a Tripo Studióba; API kulcs nem kell. A modellek generálása a Tripo kreditjeidet fogyasztja.
@@ -211,7 +213,7 @@ Várd meg, amíg megújul, vagy dolgozz kisebb csapattal.
 
 ### Hogyan kapom meg az új verziót?
 
-Az exe szól, ha van új, és egy gombra lecseréli magát. A projekt lapján ezután felajánlja a csapat fájljainak frissítését is.
+Az exe szól, ha van új, és egy gombra lecseréli magát. A projekt lapján ezután felajánlja a csapat fájljainak frissítését is. A futó csapatot ehhez nem kell leállítanod.
 
 ### Egy csapattag elakadt
 
