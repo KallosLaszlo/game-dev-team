@@ -12,7 +12,7 @@ A kezdéshez nem kell programozni tudnod, és GitHub-fiók sem kell: egy varázs
 
 ![A kezdőlap: új játék, csapat egy meglévő játékhoz, vagy egy projekt megnyitása](images/hu/start.png)
 
-**Ezen az oldalon:** [Mi kell hozzá](#mi-kell-hozzá) · [Első indítás](#első-indítás-lépésről-lépésre) · [Beszélgetés a csapattal](#beszélgetés-a-csapattal) · [Mindennapi használat](#mindennapi-használat-a-projekt-lapja) · [Visszaállás](#valami-elromlott-állj-vissza) · [A csapat](#a-csapat) · [Haladóknak](#haladóknak) · [Kérdések](#kérdések)
+**Ezen az oldalon:** [Mi kell hozzá](#mi-kell-hozzá) · [Első indítás](#első-indítás-lépésről-lépésre) · [Beszélgetés a csapattal](#beszélgetés-a-csapattal) · [Mindennapi használat](#mindennapi-használat-a-projekt-lapja) · [A kódod térképe](#a-kódod-térképe) · [Visszaállás](#valami-elromlott-állj-vissza) · [A csapat](#a-csapat) · [Haladóknak](#haladóknak) · [Kérdések](#kérdések)
 
 ## Mi kell hozzá
 
@@ -49,11 +49,14 @@ A program megkérdezi, milyen Claude előfizetésed van, és ajánl egy méretet
 
 ### 5. Mondd meg, mi kell még
 
-![Kiegészítők: kezdő mód, történet, online rész, dokumentáció, 3D modellek, asztali ikon](images/hu/extras.png)
+![Kiegészítők: kezdő mód, rövid válaszok, Remote Control, kódtérkép, történet, online rész, dokumentáció, 3D modellek, asztali ikon](images/hu/extras.png)
 
 Ha most ismerkedsz ezzel, hagyd bepipálva a **Kezdő vagyok** sort: a csapatvezető így szakszavak nélkül beszél, egyszerre egy dolgot kérdez, és elmondja, hogyan próbálhatod ki, ami elkészült.
 
-A második pipával a csapatvezetőt a Claude appból is eléred, lásd [lent](#a-claude-appból-is). A Blendert a program telepíti és köti össze a csapattal, lásd [lent](#blender-a-program-telepíti-és-összeköti).
+- **Rövid, tömör válaszok a csapatvezetőtől:** a lényeget mondja, hosszú magyarázat nélkül.
+- **A kód térképe:** a csapat gyorsabban eligazodik a játékodban, te pedig csillagrendszerként nézheted a kódot, lásd [lent](#a-kódod-térképe).
+
+Külön pipával a csapatvezetőt a Claude appból is eléred, lásd [lent](#a-claude-appból-is). A Blendert a program telepíti és köti össze a csapattal, lásd [lent](#blender-a-program-telepíti-és-összeköti).
 
 ### 6. Telepítés és indítás
 
@@ -83,18 +86,29 @@ Claude előfizetés kell hozzá, API-kulccsal nem működik. A csapat a te gépe
 
 ## Mindennapi használat: a projekt lapja
 
-![Egy projekt lapja: indítás és leállítás, ki min dolgozik, mentések](images/hu/project.png)
+![Egy projekt lapja: indítás és leállítás, ki min dolgozik, mentések, jobb oldalt pedig a kód élő térképe](images/hu/project.png)
 
 Nyisd meg az exét, válaszd a „Meglévő projektem csapatát nyitom meg” lehetőséget, aztán a játékodat. Itt:
 
 - **elindíthatod és leállíthatod** a csapatot. A munka megmarad, legközelebb onnan folytatjátok.
 - látod, **ki min dolgozik**
+- jobb oldalt nézheted **a kód térképét**, miközben a csapat dolgozik, lásd [lent](#a-kódod-térképe)
 - **mentést** készíthetsz a játékról, vagy **visszaállhatsz** egy korábbi állapotra
 - **összekötheted a Blendert** a csapattal
 - megnyithatod a **részletes beállításokat**
 - **hibajelentést** készíthetsz, ha segítség kell
 
 Az asztali ikon közvetlenül a csapatot indítja.
+
+## A kódod térképe
+
+A projekt lapjának jobb oldala csillagrendszerként mutatja a játékodat. Minden csillag egy fájl, egy osztály vagy egy függvény, a vonalak pedig azt mutatják, mi mihez tartozik. Ha a csapat módosít valamit, a kép kicsivel később magától újrarajzolódik. Egérrel forgathatod és nagyíthatod.
+
+Nem csak nézni való: a csapatvezető és a csapattagok ugyanezt a térképet kérdezik meg, mielőtt keresni kezdenek. Megmondja nekik, hol van egy függvény, és mi hívja, így kevesebb fájlt olvasnak el, és látják, mi mást érint egy módosítás.
+
+Neked nincs vele teendőd. Meglévő játéknál a program magától feltérképezi a kódot, amikor legközelebb mentesz vagy elindítod a csapatot. Első alkalommal ehhez letölt még egy programot (kb. 47 MB). Nagy projektnél ez néhány perc is lehet, a csapat közben már dolgozhat.
+
+Ha nem kéred, vedd ki a pipát **A kód térképe** sorból a részletes beállításokban.
 
 ## Valami elromlott? Állj vissza
 
@@ -129,6 +143,8 @@ A kis csapatban a csapatvezető rakja össze a kész részeket. Két segéd mind
 A **részletes beállításokban** kipipálod, kire van szükséged, és kiválasztod a modelleket meg a fejlesztők számát. Az „+ Új csapattag...” gombbal sajátot is kitalálhatsz, például egy story line felelőst: megadod a nevét és egy-két mondatban a feladatát, a részletes leírást pedig megírja a Claude Code.
 
 A „legújabb” mindig a család legújabb modellje: ha kijön egy új, nyisd meg újra a részletes beállításokat, és ments.
+
+**Minden új feladat tiszta lappal indul.** Mielőtt egy csapattag olyan feladatot kap, amelynek nincs köze az előzőhöz, a program kiüríti a beszélgetését, így a régi munka nem zavarja meg, és a keretedet sem fogyasztja. Ha a csapatvezető ugyanahhoz a munkához küldi vissza, megmarad, amit tud.
 
 **Akkor is módosíthatsz, amikor a csapat fut.** A „Mentés és indítás” gomb után csak azok a csapattagok indulnak újra, akiket a változás érint. Aki épp dolgozik, befejezi a feladatát, és a következőnél vált át. A csapatvezető akkor vált át, amikor senkinek nincs feladata, és a beszélgetésed megmarad. Ha rá várni kell, a projekt lapján egy üzenet és egy gomb jelzi.
 
@@ -206,6 +222,12 @@ A csapattagok a projekted mappájában fájlokat módosítanak és parancsokat f
 ### Felkerül valahova a játékom?
 
 Maga a program semmit nem tölt fel. Az ügynökök Claude Code sessionök, tehát amit a projektedből elolvasnak, az eljut az Anthropichoz, mint a Claude Code bármilyen használatakor.
+
+### Milyen program készíti a kód térképét?
+
+A [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp), egy ingyenes, nyílt forrású program (MIT). A te gépeden fut, és a térkép is ott marad. A helye: `%LOCALAPPDATA%\claude-herder-team\codemap`; ha a Windows ott nem engedi tárolni az adatait, akkor `C:\claude-herder-team`.
+
+Ha a kép nem jelenik meg az ablakban, a gombbal a böngészőben nyithatod meg. A csapat mindkét esetben tudja használni a térképet.
 
 ### Azt írja, hogy elfogyott a keret
 

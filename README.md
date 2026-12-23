@@ -12,7 +12,7 @@ You need no programming knowledge and no GitHub account to start: a wizard sets 
 
 ![The start page: new game, a team for a game you already have, or open a project](images/en/start.png)
 
-**On this page:** [What you need](#what-you-need) · [First start](#first-start-step-by-step) · [Talking to the team](#talking-to-the-team) · [Every day](#every-day-the-page-of-your-project) · [Going back](#something-broke-go-back) · [The team](#the-team) · [For advanced users](#for-advanced-users) · [Questions](#questions)
+**On this page:** [What you need](#what-you-need) · [First start](#first-start-step-by-step) · [Talking to the team](#talking-to-the-team) · [Every day](#every-day-the-page-of-your-project) · [The map of your code](#the-map-of-your-code) · [Going back](#something-broke-go-back) · [The team](#the-team) · [For advanced users](#for-advanced-users) · [Questions](#questions)
 
 ## What you need
 
@@ -49,11 +49,14 @@ The program asks which Claude plan you have and suggests a size. A small team ca
 
 ### 5. Say what else you need
 
-![The page of the extras: beginner mode, story, online part, documentation, 3D models, desktop icon](images/en/extras.png)
+![The page of the extras: beginner mode, short answers, Remote Control, code map, story, online part, documentation, 3D models, desktop icon](images/en/extras.png)
 
 Leave **I am a beginner** ticked if you are new to this: the lead then talks without technical words, asks one thing at a time, and tells you how to try what is finished.
 
-With the second tick you reach the lead from the Claude app too, see [below](#from-the-claude-app-too). The program installs Blender and connects it to the team, see [below](#blender-the-program-installs-and-connects-it).
+- **Short, concise answers from the lead:** it says what matters and leaves out the long explanations.
+- **A map of the code:** the team finds its way around your game faster, and you can watch the code as a galaxy, see [below](#the-map-of-your-code).
+
+There is also a tick for reaching the lead from the Claude app, see [below](#from-the-claude-app-too). The program installs Blender and connects it to the team, see [below](#blender-the-program-installs-and-connects-it).
 
 ### 6. Install and start
 
@@ -83,18 +86,29 @@ This needs a Claude subscription; it does not work with an API key. The team wor
 
 ## Every day: the page of your project
 
-![The page of a project: start and stop, who works on what, saved states](images/en/project.png)
+![The page of a project: start and stop, who works on what, saved states, and the live map of the code on the right](images/en/project.png)
 
 Open the exe, choose "I want to open the team of a project", then your game. Here you can:
 
 - **start and stop** the team. The work is kept, and you go on from there next time.
 - see **who works on what**
+- watch **the map of the code** on the right while the team works, see [below](#the-map-of-your-code)
 - **save** the game or **go back** to an earlier state
 - **connect Blender** to the team
 - open the **detailed settings**
 - make an **error report** if you need help
 
 The icon on your desktop starts the team directly.
+
+## The map of your code
+
+The right side of the project's page shows your game as a galaxy. Every star is a file, a class or a function, and the lines show how they belong together. When the team changes something, the picture redraws itself a little later. You can turn it and zoom in with the mouse.
+
+It is not only something to look at: the lead and the members ask the same map before they search. It tells them where a function is and what calls it, so they read fewer files and see what else a change touches.
+
+You do not have to do anything for it. In a game you already have, the program maps the code by itself the next time you save or start the team. The first time it downloads one more program (about 47 MB). A big project can take a few minutes, and the team can work meanwhile.
+
+If you do not want it, take out the tick **A map of the code** in the detailed settings.
 
 ## Something broke? Go back
 
@@ -129,6 +143,8 @@ In the small team the lead puts the finished parts together. Two helpers for qui
 In the **detailed settings** you tick the members you need, choose their models and the number of developers. With "+ New member..." you can make up your own, for example somebody for the story line: give a name and one or two sentences about the job, and Claude Code writes the detailed description.
 
 "Newest" always means the newest model of the family: when a new one comes out, open the detailed settings again and save.
+
+**Every new task starts with a clean head.** Before a member gets a task that has nothing to do with its last one, its conversation is emptied, so old work does not confuse it and does not use up your plan. When the lead sends it back to the same work, it keeps what it knows.
 
 **You can change the team while it runs.** After "Save and start" only the members the change concerns start again. A member that is working finishes its task and changes with the next one. The lead changes when nobody has a task, and your conversation is kept. If you have to wait for that, the page of the project shows a note and a button.
 
@@ -206,6 +222,12 @@ The members change files and run commands in the folder of your project without 
 ### Is my game uploaded anywhere?
 
 The program itself uploads nothing. The agents are Claude Code sessions, so what they read of your project goes to Anthropic, as with any use of Claude Code.
+
+### What is the program behind the code map?
+
+It is [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp), a free, open-source program (MIT). It runs on your computer, and the map stays there too. It is in the folder `%LOCALAPPDATA%\claude-herder-team\codemap`; if Windows does not let it keep its data there, it uses `C:\claude-herder-team`.
+
+If the picture does not appear in the window, press the button that opens it in your browser. The team can use the map either way.
 
 ### It says my usage has run out
 
