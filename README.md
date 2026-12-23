@@ -53,7 +53,7 @@ The program asks which Claude plan you have and suggests a size. A small team ca
 
 Leave **I am a beginner** ticked if you are new to this: the lead then talks without technical words, asks one thing at a time, and tells you how to try what is finished.
 
-With the second tick you reach the lead from the Claude app too, see [below](#from-the-claude-app-too).
+With the second tick you reach the lead from the Claude app too, see [below](#from-the-claude-app-too). The program installs Blender and connects it to the team, see [below](#blender-the-program-installs-and-connects-it).
 
 ### 6. Install and start
 
@@ -90,6 +90,7 @@ Open the exe, choose "I want to open the team of a project", then your game. Her
 - **start and stop** the team. The work is kept, and you go on from there next time.
 - see **who works on what**
 - **save** the game or **go back** to an earlier state
+- **connect Blender** to the team
 - open the **detailed settings**
 - make an **error report** if you need help
 
@@ -117,7 +118,7 @@ The present state is saved first, so you can undo this too. All saved states sta
 | Backend | server side, network, database | | | ✓ |
 | Documentation | writes down how the game works | | | ✓ |
 | Tripo | generates new 3D models with your Tripo Studio account | extra | extra | extra |
-| Blender | edits 3D models in a running Blender | extra | extra | extra |
+| Blender | edits 3D models in Blender | extra | extra | extra |
 
 In the small team the lead puts the finished parts together. Two helpers for quick searches in the code and on the web are always there.
 
@@ -132,7 +133,36 @@ In the **detailed settings** you tick the members you need, choose their models 
 ### 3D models
 
 - **Tripo:** a window opens where you sign in to Tripo Studio; no API key is needed. Generating models spends your Tripo credits.
-- **Blender:** in Blender open Preferences → Get Extensions → Repositories, add `https://lab.blender.org/`, then install and enable the MCP add-on. Blender has to be running when the Blender member gets a task.
+- **Blender:** a free program in which the Blender member edits the models. You do not have to know it or set it up, see below.
+
+### Blender: the program installs and connects it
+
+Tick **Editing 3D models (Blender)** in the wizard. If you already have a team, open the page of your project and press **Connect Blender**.
+
+![The page of a project: the Blender part shows whether the connection works](images/en/blender.png)
+
+The program does this for you and skips what is already done:
+
+1. It installs Blender if it is not on your computer yet (a few hundred MB; Windows may ask for permission, choose Yes). Blender 5.1 or newer is needed.
+2. It installs the official **MCP** add-on of Blender Lab. The team member works in Blender through it.
+3. It switches on internet access in Blender (**Allow Online Access**). The add-on does not work without it, and Blender does not tell you so.
+4. It opens Blender and checks that the connection works.
+
+If Blender is open, first save your work in it and close it. Later the team member opens Blender itself when it has work in it. Leave it open while the member works.
+
+<details>
+<summary><b>I want to set it up by hand, or the button did not help</b></summary>
+
+1. Download Blender from https://www.blender.org/download/ and install it with the default settings.
+2. Open it and choose **Edit → Preferences**.
+3. On the **System** tab, in the **Network** part, tick **Allow Online Access**.
+4. On the **Get Extensions** tab, top right: **Repositories → + → Add Remote Repository**. The address is `https://lab.blender.org/`, then **Create**.
+5. Search for `MCP` (made by Blender Lab) and press **Install**.
+6. Restart Blender, then press **Connect Blender** on the page of your project. If all is well it says "Connected: Blender is open and answers".
+
+You do not have to edit any file.
+
+</details>
 
 ## For advanced users
 

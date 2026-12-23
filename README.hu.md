@@ -53,7 +53,7 @@ A program megkérdezi, milyen Claude előfizetésed van, és ajánl egy méretet
 
 Ha most ismerkedsz ezzel, hagyd bepipálva a **Kezdő vagyok** sort: a csapatvezető így szakszavak nélkül beszél, egyszerre egy dolgot kérdez, és elmondja, hogyan próbálhatod ki, ami elkészült.
 
-A második pipával a csapatvezetőt a Claude appból is eléred, lásd [lent](#a-claude-appból-is).
+A második pipával a csapatvezetőt a Claude appból is eléred, lásd [lent](#a-claude-appból-is). A Blendert a program telepíti és köti össze a csapattal, lásd [lent](#blender-a-program-telepíti-és-összeköti).
 
 ### 6. Telepítés és indítás
 
@@ -90,6 +90,7 @@ Nyisd meg az exét, válaszd a „Meglévő projektem csapatát nyitom meg” le
 - **elindíthatod és leállíthatod** a csapatot. A munka megmarad, legközelebb onnan folytatjátok.
 - látod, **ki min dolgozik**
 - **mentést** készíthetsz a játékról, vagy **visszaállhatsz** egy korábbi állapotra
+- **összekötheted a Blendert** a csapattal
 - megnyithatod a **részletes beállításokat**
 - **hibajelentést** készíthetsz, ha segítség kell
 
@@ -117,7 +118,7 @@ A mostani állapotot a program előbb elmenti, így ezt is vissza tudod csináln
 | Backend | szerver oldal, hálózat, adatbázis | | | ✓ |
 | Dokumentáló | leírja, hogyan működik a játék | | | ✓ |
 | Tripo | új 3D modelleket generál a Tripo Studio fiókoddal | külön | külön | külön |
-| Blender | 3D modelleket szerkeszt a futó Blenderben | külön | külön | külön |
+| Blender | 3D modelleket szerkeszt a Blenderben | külön | külön | külön |
 
 A kis csapatban a csapatvezető rakja össze a kész részeket. Két segéd mindig van, ők gyorsan keresnek a kódban és a weben.
 
@@ -132,7 +133,36 @@ A „legújabb” mindig a család legújabb modellje: ha kijön egy új, nyisd 
 ### 3D modellek
 
 - **Tripo:** megnyílik egy ablak, ahol bejelentkezel a Tripo Studióba; API kulcs nem kell. A modellek generálása a Tripo kreditjeidet fogyasztja.
-- **Blender:** a Blenderben Preferences → Get Extensions → Repositories, add hozzá a `https://lab.blender.org/` címet, majd telepítsd és kapcsold be az MCP add-ont. A Blendernek futnia kell, amikor a Blender csapattag feladatot kap.
+- **Blender:** ingyenes program, amelyben a Blender csapattag a modelleket szerkeszti. Nem kell ismerned és beállítanod, lásd lent.
+
+### Blender: a program telepíti és összeköti
+
+Pipáld be a varázslóban a **3D modellek szerkesztése (Blender)** sort. Ha már van csapatod, nyisd meg a projekt lapját, és nyomd meg a **Blender összekötése** gombot.
+
+![A projekt lapja: a Blender rész megmutatja, hogy él-e a kapcsolat](images/hu/blender.png)
+
+A program ezeket csinálja meg helyetted, és kihagyja, ami már kész:
+
+1. Telepíti a Blendert, ha még nincs a gépeden (néhány száz MB; a Windows engedélyt kérhet, ott válaszd az Igent). Legalább 5.1-es Blender kell.
+2. Telepíti a Blender Lab hivatalos **MCP** kiegészítőjét. Ezen át dolgozik a csapattag a Blenderben.
+3. Bekapcsolja a Blenderben az internetelérést (**Allow Online Access**). Enélkül a kiegészítő nem működik, és a Blender ezt nem is jelzi.
+4. Megnyitja a Blendert, és megnézi, hogy él-e a kapcsolat.
+
+Ha a Blender nyitva van, előbb mentsd el benne a munkádat, és zárd be. Később a csapattag magától megnyitja a Blendert, amikor dolga van vele. Hagyd nyitva, amíg dolgozik.
+
+<details>
+<summary><b>Kézzel szeretném beállítani, vagy a gomb nem segített</b></summary>
+
+1. Töltsd le a Blendert innen: https://www.blender.org/download/ , és telepítsd az alapbeállításokkal.
+2. Nyisd meg, és válaszd az **Edit → Preferences** menüt.
+3. A **System** lap **Network** részében pipáld be az **Allow Online Access** sort.
+4. A **Get Extensions** lapon, jobbra fent: **Repositories → + → Add Remote Repository**. A címhez ezt írd: `https://lab.blender.org/`, majd **Create**.
+5. Keress rá erre: `MCP` (a készítője a Blender Lab), és nyomd meg az **Install** gombot.
+6. Indítsd újra a Blendert, aztán a projekt lapján nyomd meg a **Blender összekötése** gombot. Ha minden rendben, ezt írja: „Összekötve: a Blender nyitva van, és válaszol”.
+
+Fájlt nem kell szerkesztened.
+
+</details>
 
 ## Haladóknak
 
