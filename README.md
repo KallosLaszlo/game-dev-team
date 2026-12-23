@@ -1,10 +1,10 @@
 <img src="icon.png" width="96" alt="">
 
-# Game-dev-team
+# Game-dev-team: a Claude Code agent team for game development
 
 [Magyar leírás](README.hu.md)
 
-A team of [Claude Code](https://claude.com/claude-code) agents that develops your game with you, on Windows. You talk to the lead; it splits the work and hands it to developers who work **at the same time, each on its own git branch**. A merger reviews the finished branches and puts them together.
+A multi-agent team of [Claude Code](https://claude.com/claude-code) AI agents that develops your game with you, on Windows, in Unreal Engine, Unity, Godot or any other engine. You talk to the lead; it splits the work and hands it to developers who work **at the same time, each on its own git branch**. A merger reviews the finished branches and puts them together.
 
 **[Download Game-dev-team.exe](https://github.com/KallosLaszlo/game-dev-team/releases/latest/download/Game-dev-team.exe)** · [all versions](https://github.com/KallosLaszlo/game-dev-team/releases)
 
@@ -16,7 +16,7 @@ A team of [Claude Code](https://claude.com/claude-code) agents that develops you
 - your own Claude subscription; several sessions run at the same time, so your usage runs out faster than with one
 - free disk space: every member with its own branch has a full copy of the project
 
-Any engine will do (Unreal, Unity, Godot, your own...): you name it on the "Settings" page.
+The team is not tied to an engine: you name yours on the "Settings" page.
 
 ## Getting started
 
