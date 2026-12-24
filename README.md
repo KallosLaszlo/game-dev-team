@@ -65,14 +65,14 @@ The program suggests a size that fits your plan. A small team can do the same as
 
 ### 6. Say what else you need
 
-![The page of the extras: beginner mode, short answers, Remote Control, code map, story, online part, documentation, 3D models, desktop icon](images/en/extras.png)
+![The page of the extras: beginner mode, short answers, Remote Control, code map, story, online part, documentation, 3D models, voices, desktop icon](images/en/extras.png)
 
 Leave **I am a beginner** ticked if you are new to this: the lead then talks without technical words, asks one thing at a time, and tells you how to try what is finished.
 
 - **Short, concise answers from the lead:** it says what matters and leaves out the long explanations.
 - **A map of the code:** the team finds its way around your game faster, and you can watch the code as a galaxy, see [below](#the-map-of-your-code).
 
-There is also a tick for reaching the lead from the Claude app, see [below](#from-the-claude-app-too). The program installs Blender and connects it to the team, see [below](#blender-the-program-installs-and-connects-it).
+There is also a tick for reaching the lead from the Claude app, see [below](#from-the-claude-app-too). The program installs Blender and connects it to the team, see [below](#blender-the-program-installs-and-connects-it). If your characters should speak, tick **Speech and sound effects (ElevenLabs)**: the next page leads you through it, see [below](#voices-and-sound-effects-elevenlabs).
 
 ### 7. Install and start
 
@@ -125,6 +125,7 @@ Open the exe, choose "I want to open the team of a project", then your game. Her
 - watch **the map of the code** on the right while the team works, see [below](#the-map-of-your-code)
 - **save** the game or **go back** to an earlier state
 - **connect Blender** to the team
+- **add voices** to the team, see [below](#voices-and-sound-effects-elevenlabs)
 - open the **detailed settings**
 - make an **error report** if you need help
 
@@ -175,6 +176,7 @@ The present state is saved first, so you can undo this too. All saved states sta
 | Documentation | writes down how the game works | | | ✓ |
 | Tripo | generates new 3D models with your Tripo Studio account | extra | extra | extra |
 | Blender | edits 3D models in Blender | extra | extra | extra |
+| Sound engineer | speech for the dialogue and sound effects, with your ElevenLabs account | extra | extra | extra |
 
 In the small team the lead puts the finished parts together. Two helpers for quick searches in the code and on the web are always there.
 
@@ -224,6 +226,27 @@ You do not have to edit any file.
 
 </details>
 
+### Voices and sound effects: ElevenLabs
+
+The sound engineer turns the dialogue of your game into speech and makes sound effects. It works with [ElevenLabs](https://elevenlabs.io), a separate service. You do not have to know it: one page of the wizard leads you through it.
+
+![The ElevenLabs page of the wizard: do you have an account, which plan do you start with, how the connection works](images/en/voice.png)
+
+1. **Account:** if you have none, a button opens the sign-up page of ElevenLabs.
+2. **Plan:** the page says what each one is enough for. There is a free one to start with, but you may not earn money with the sound made that way. You can subscribe only on the page of ElevenLabs.
+3. **Connection:** your browser opens, you sign in and click **Authorize**. There is no key to copy, and the program never sees your password or card number.
+
+**You already have a team?** Open the page of your project and press **Add voices to the team**. You do not have to stop a running team for that.
+
+Then tell the lead who should speak, for example: "Give the old miner a voice!"
+
+- You get two or three samples for every character, and you choose. The button **Listen to the voices** on the page of your project plays the samples and the finished lines.
+- Only new and changed lines are recorded; the finished ones do not cost anything again.
+- Before a larger batch (more than 2,000 characters) the team tells you how much it needs, and waits for your yes.
+- It does not imitate real people or characters from other works.
+
+This part is new. If it does not work with your account or plan, please [open an issue](https://github.com/KallosLaszlo/game-dev-team/issues/new).
+
 ## For advanced users
 
 Every developer works on their own git branch in their own worktree; the merger (or the lead) merges the finished branches into yours. Nothing is pushed to GitHub unless you turn it on. All settings are in `.claude/team/team.conf` in your project.
@@ -263,7 +286,7 @@ The members change files and run commands in the folder of your project without 
 
 ### Is my game uploaded anywhere?
 
-The program itself uploads nothing. The agents are Claude Code sessions, so what they read of your project goes to Anthropic, as with any use of Claude Code.
+The program itself uploads nothing. The agents are Claude Code sessions, so what they read of your project goes to Anthropic, as with any use of Claude Code. If you use the sound engineer, the lines to be spoken and the descriptions of the sounds go to ElevenLabs; with Tripo, the descriptions and pictures of the models go to Tripo.
 
 ### What is the program behind the code map?
 

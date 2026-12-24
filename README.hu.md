@@ -65,14 +65,14 @@ A program az előfizetésedhez ajánl egy méretet. A kis csapat ugyanazt tudja,
 
 ### 6. Mondd meg, mi kell még
 
-![Kiegészítők: kezdő mód, rövid válaszok, Remote Control, kódtérkép, történet, online rész, dokumentáció, 3D modellek, asztali ikon](images/hu/extras.png)
+![Kiegészítők: kezdő mód, rövid válaszok, Remote Control, kódtérkép, történet, online rész, dokumentáció, 3D modellek, hangok, asztali ikon](images/hu/extras.png)
 
 Ha most ismerkedsz ezzel, hagyd bepipálva a **Kezdő vagyok** sort: a csapatvezető így szakszavak nélkül beszél, egyszerre egy dolgot kérdez, és elmondja, hogyan próbálhatod ki, ami elkészült.
 
 - **Rövid, tömör válaszok a csapatvezetőtől:** a lényeget mondja, hosszú magyarázat nélkül.
 - **A kód térképe:** a csapat gyorsabban eligazodik a játékodban, te pedig csillagrendszerként nézheted a kódot, lásd [lent](#a-kódod-térképe).
 
-Külön pipával a csapatvezetőt a Claude appból is eléred, lásd [lent](#a-claude-appból-is). A Blendert a program telepíti és köti össze a csapattal, lásd [lent](#blender-a-program-telepíti-és-összeköti).
+Külön pipával a csapatvezetőt a Claude appból is eléred, lásd [lent](#a-claude-appból-is). A Blendert a program telepíti és köti össze a csapattal, lásd [lent](#blender-a-program-telepíti-és-összeköti). Ha azt szeretnéd, hogy a szereplőid megszólaljanak, pipáld be a **Beszéd és hangeffektek (ElevenLabs)** sort: a következő lap végigvezet rajta, lásd [lent](#beszéd-és-hangeffektek-elevenlabs).
 
 ### 7. Telepítés és indítás
 
@@ -125,6 +125,7 @@ Nyisd meg az exét, válaszd a „Meglévő projektem csapatát nyitom meg” le
 - jobb oldalt nézheted **a kód térképét**, miközben a csapat dolgozik, lásd [lent](#a-kódod-térképe)
 - **mentést** készíthetsz a játékról, vagy **visszaállhatsz** egy korábbi állapotra
 - **összekötheted a Blendert** a csapattal
+- **hangokat adhatsz** a csapathoz, lásd [lent](#beszéd-és-hangeffektek-elevenlabs)
 - megnyithatod a **részletes beállításokat**
 - **hibajelentést** készíthetsz, ha segítség kell
 
@@ -175,6 +176,7 @@ A mostani állapotot a program előbb elmenti, így ezt is vissza tudod csináln
 | Dokumentáló | leírja, hogyan működik a játék | | | ✓ |
 | Tripo | új 3D modelleket generál a Tripo Studio fiókoddal | külön | külön | külön |
 | Blender | 3D modelleket szerkeszt a Blenderben | külön | külön | külön |
+| Hangmérnök | beszéd a párbeszédekhez és hangeffektek az ElevenLabs-fiókoddal | külön | külön | külön |
 
 A kis csapatban a csapatvezető rakja össze a kész részeket. Két segéd mindig van, ők gyorsan keresnek a kódban és a weben.
 
@@ -224,6 +226,27 @@ Fájlt nem kell szerkesztened.
 
 </details>
 
+### Beszéd és hangeffektek: ElevenLabs
+
+A hangmérnök a játékod párbeszédeiből beszédet készít, és hangeffekteket is csinál. Az [ElevenLabs](https://elevenlabs.io) nevű külön szolgáltatással dolgozik. Nem kell ismerned: a varázsló egyik lapja végigvezet rajta.
+
+![A varázsló ElevenLabs-lapja: van-e fiókod, melyik csomaggal kezdesz, hogyan működik az összekötés](images/hu/voice.png)
+
+1. **Fiók:** ha még nincs, egy gomb megnyitja az ElevenLabs regisztrációs oldalát.
+2. **Csomag:** a lap leírja, melyik mire elég. Van ingyenes is, kezdésnek jó, de az így készült hanggal nem kereshetsz pénzt. Előfizetni csak az ElevenLabs oldalán tudsz.
+3. **Összekötés:** megnyílik a böngésződ, bejelentkezel, és az **Authorize** gombra kattintasz. Kulcsot nem kell másolnod, a jelszavadat és a kártyaszámodat a program soha nem látja.
+
+**Már van csapatod?** Nyisd meg a projekt lapját, és nyomd meg a **Hangok hozzáadása a csapathoz** gombot. A futó csapatot nem kell hozzá leállítanod.
+
+Ezután írd meg a csapatvezetőnek, ki szólaljon meg, például: „Adj hangot az öreg bányásznak!”
+
+- Szereplőnként két-három mintát kapsz, és te választasz. A mintákat és a kész mondatokat a projekt lapján a **Hangok meghallgatása** gombbal hallgathatod meg.
+- Csak az új és a megváltozott mondatokat veszi fel, a készek nem kerülnek újra pénzbe.
+- Nagyobb adag előtt (2000 karakter fölött) a csapat megmondja, mennyi kell hozzá, és megvárja, hogy rábólints.
+- Valódi embereket és más művek szereplőit nem utánozza.
+
+Ez a rész új. Ha a te fiókoddal vagy csomagoddal nem működik, [írj egy issue-t](https://github.com/KallosLaszlo/game-dev-team/issues/new).
+
 ## Haladóknak
 
 Minden fejlesztő a saját git branchén, saját worktree-ben dolgozik; a kész brancheket az összefésülő (vagy a csapatvezető) olvasztja be a tiédbe. A GitHubra semmi nem kerül fel, hacsak be nem kapcsolod. Minden beállítás a projekted `.claude/team/team.conf` fájljában van.
@@ -263,7 +286,7 @@ A csapattagok a projekted mappájában fájlokat módosítanak és parancsokat f
 
 ### Felkerül valahova a játékom?
 
-Maga a program semmit nem tölt fel. Az ügynökök Claude Code sessionök, tehát amit a projektedből elolvasnak, az eljut az Anthropichoz, mint a Claude Code bármilyen használatakor.
+Maga a program semmit nem tölt fel. Az ügynökök Claude Code sessionök, tehát amit a projektedből elolvasnak, az eljut az Anthropichoz, mint a Claude Code bármilyen használatakor. Ha használod a hangmérnököt, a felolvasandó mondatok és a hangok leírásai az ElevenLabshez kerülnek; a Tripónál a modellek leírásai és képei a Tripóhoz.
 
 ### Milyen program készíti a kód térképét?
 
