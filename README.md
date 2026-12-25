@@ -336,6 +336,8 @@ Wait until your plan renews, or work with a smaller team. The page of your proje
 
 The exe looks for one when it starts, and at most once an hour while you are using it. It tells you when there is one and replaces itself at the press of a button. On the page of a project it then offers to update the files of the team too. You do not have to stop a running team for that.
 
+**Claude Code** gets new versions too. When you start the team and there is one, the program asks whether to install it first. Close every other window of Claude Code before that: Windows does not replace a program that is running.
+
 ### A team member is stuck
 
 You do not have to stop anything. When a command hangs, the team asks the member to look at it and stop it, and if that does not help, it tells the lead. In an older project, press **Update the team** on its page first.

@@ -336,6 +336,8 @@ Várd meg, amíg megújul, vagy dolgozz kisebb csapattal. A projekted lapja megm
 
 Az exe induláskor megnézi, van-e új, és amíg használod, utána is óránként legfeljebb egyszer. Ha van, szól, és egy gombra lecseréli magát. A projekt lapján ezután felajánlja a csapat fájljainak frissítését is. A futó csapatot ehhez nem kell leállítanod.
 
+A **Claude Code-ból** is jönnek új verziók. Ha a csapat indításakor van ilyen, a program megkérdezi, telepítse-e előbb. Ehhez zárd be a többi Claude Code ablakot: a Windows nem engedi cserélni a programot, amíg fut.
+
 ### Egy csapattag elakadt
 
 Nem kell semmit leállítanod. Ha egy parancs beragad egy csapattagnál, a csapat magától megkéri, hogy nézze meg és állítsa le, és ha ez sem segít, szól a csapatvezetőnek. Régebbi projektnél ehhez nyomd meg a projekt lapján a **Csapat frissítése** gombot.
