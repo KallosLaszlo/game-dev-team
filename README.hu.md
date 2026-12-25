@@ -132,13 +132,15 @@ Ha sötétebben szereted, bal oldalt lent nyomd meg a **Sötét felület** gombo
 
 ## Mennyit fogyasztott a csapat?
 
-![A keretek, a csapattagok tokenjei és a napok naptára](images/hu/usage.png)
+![A keretek, a csapattagok tokenjei és a fogyasztási előzmények egy év naptárával](images/hu/usage.png)
 
 Az áttekintésen látod:
 
 - **5 órás keret** és **heti keret:** mennyit használtál el a Claude-előfizetésedből, és mikor újul meg. Ebbe minden Claude-használatod beleszámít, nem csak a csapaté. Napi keret a Claude-nál nincs.
 - **A csapattagok tokenjei** az indítás óta és az egész projektben: látod, ki használja a legtöbbet.
-- **Napi fogyasztás:** egy négyzet egy nap; minél erősebb a színe, annál több token fogyott. Vidd az egeret egy nap fölé, és látod a számot.
+- **Fogyasztási előzmények:** egy-egy oszlop az elmúlt 30 nap mindegyikéhez. Az **1 év** gombra az egész év naptára jön: egy négyzet egy nap, és minél erősebb a színe, annál több token fogyott. Vidd az egeret egy nap fölé, és látod a számot. Az előzmények erre a projektre vonatkoznak, minden projektnek saját van.
+
+A csapatvezető, aki éppen dolgozik, és aki rád vár, mindig felül látszik. A többiek egy sor mögött vannak: kattints **A többiek** sorra, ha látni szeretnéd őket. A tokenjeik az összegben így is benne vannak.
 
 A program a Claude Code naplóiból számolja a tokeneket, a gépeden. A régi naplókat a Claude Code egy idő után törli; amit a program egyszer megszámolt, az megmarad. A számok a csapat első válasza után jelennek meg. A keretet a Claude csak előfizetésnél adja meg, API kulcsnál nem.
 
@@ -297,7 +299,20 @@ Maga a program semmit nem tölt fel. Az ügynökök Claude Code sessionök, teh�
 
 ### Kinek a munkája van a programban?
 
-Az exében egyetlen idegen rész van: a Microsoft Edge WebView2, ez mutatja a kód térképét. A licencét a programban, a **Névjegy és licencek** alatt olvashatod. A többi program nincs benne az exében. A telepítő a készítőjüktől tölti le őket, amikor szükség van rájuk, és mindegyikre a saját feltételei érvényesek: Git for Windows, jq, Claude Code, Herdr, a Blender a Blender Lab MCP kiegészítőjével, és a codebase-memory-mcp.
+Az exében egyetlen idegen rész van: a Microsoft Edge WebView2, ez mutatja a kód térképét. A licencét a programban, a **Névjegy és licencek** alatt olvashatod. A többi program nincs benne az exében. A telepítő a készítőjüktől tölti le őket, amikor szükség van rájuk, és mindegyikre a saját licence érvényes:
+
+| Program | Készítő | Licenc |
+| --- | --- | --- |
+| [Git for Windows](https://gitforwindows.org) | The Git Development Community | GPL-2.0 |
+| [jq](https://jqlang.org) | Stephen Dolan | MIT |
+| [uv](https://github.com/astral-sh/uv) | Astral | MIT / Apache-2.0 |
+| [Claude Code](https://claude.com/product/claude-code) | Anthropic | a cég saját feltételei |
+| [Herdr](https://github.com/herdrdev/herdr) | herdrdev | Apache-2.0 |
+| [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | DeusData | MIT |
+| [Blender](https://www.blender.org) | Blender Foundation | GPL-3.0-or-later |
+| [MCP (Blender)](https://www.blender.org/lab/mcp-server/) | Blender Lab | GPL-3.0-or-later |
+
+A Unity, az Unreal Engine, a Godot, az [ElevenLabs](https://elevenlabs.io) és a [Tripo](https://studio.tripo3d.ai) csak akkor játszik szerepet, ha te választod, a saját feltételeikkel.
 
 A Claude és a Claude Code név az Anthropicé; a Godot, a Unity, az Unreal Engine, a Blender, a Tripo és az ElevenLabs a tulajdonosaiké. Ezt a programot egy független fejlesztő készíti, egyikük sem ellenőrizte vagy támogatja.
 

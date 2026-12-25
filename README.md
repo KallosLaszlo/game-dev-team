@@ -132,13 +132,15 @@ If you like it darker, press **Dark look** at the bottom left.
 
 ## How much has the team used?
 
-![The limits, the tokens of every member and the calendar of the days](images/en/usage.png)
+![The limits, the tokens of every member and the usage history as a calendar of the year](images/en/usage.png)
 
 The overview shows it:
 
 - **5-hour limit** and **weekly limit:** how much of your Claude plan is used up, and when it starts again. Everything you use Claude for counts, not only the team. Claude has no daily limit.
 - **The tokens of every member**, since the team was started and in the whole project, so you see who needs the most.
-- **Use per day:** one square is one day; the stronger its color, the more tokens were used. Hold the mouse over a day to see the number.
+- **Usage history:** a bar for each of the last 30 days. Press **1 year** for a calendar of the whole year: one square is one day, and the stronger its color, the more tokens were used. Hold the mouse over a day to see the number. The history belongs to this project; every project has its own.
+
+The lead, everybody who is working and everybody who waits for you are always on top. The rest of the team stands behind one line, **The others**: click it to see them. Their tokens are in the sum either way.
 
 The program counts the tokens from the logs of Claude Code on your computer. Claude Code deletes old logs after a while; what the program has counted once, it remembers. The numbers appear after the team's first answer. Claude tells the limits only with a subscription, not with an API key.
 
@@ -297,7 +299,20 @@ The program itself uploads nothing. The agents are Claude Code sessions, so what
 
 ### Whose work is in the program?
 
-The exe holds one part that is not ours: Microsoft Edge WebView2, which shows the map of the code. Its licence can be read in the program, under **About and licences**. The other programs are not in the exe. The setup downloads them from their makers when they are needed, and their own terms apply: Git for Windows, jq, Claude Code, Herdr, Blender with the MCP add-on of Blender Lab, and codebase-memory-mcp.
+The exe holds one part that is not ours: Microsoft Edge WebView2, which shows the map of the code. Its licence can be read in the program, under **About and licences**. The other programs are not in the exe. The setup downloads them from their makers when they are needed, and each has its own licence:
+
+| Program | Made by | Licence |
+| --- | --- | --- |
+| [Git for Windows](https://gitforwindows.org) | The Git Development Community | GPL-2.0 |
+| [jq](https://jqlang.org) | Stephen Dolan | MIT |
+| [uv](https://github.com/astral-sh/uv) | Astral | MIT / Apache-2.0 |
+| [Claude Code](https://claude.com/product/claude-code) | Anthropic | the company's own terms |
+| [Herdr](https://github.com/herdrdev/herdr) | herdrdev | Apache-2.0 |
+| [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | DeusData | MIT |
+| [Blender](https://www.blender.org) | Blender Foundation | GPL-3.0-or-later |
+| [MCP (Blender)](https://www.blender.org/lab/mcp-server/) | Blender Lab | GPL-3.0-or-later |
+
+Unity, Unreal Engine, Godot, [ElevenLabs](https://elevenlabs.io) and [Tripo](https://studio.tripo3d.ai) are only used when you choose them, under their own terms.
 
 Claude and Claude Code are names of Anthropic; Godot, Unity, Unreal Engine, Blender, Tripo and ElevenLabs belong to their owners. This program is made by an independent developer and none of them has checked or endorsed it.
 
