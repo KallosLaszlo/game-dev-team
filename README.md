@@ -10,7 +10,7 @@ You need no programming knowledge and no GitHub account to start: a wizard sets 
 
 **[Download Game-dev-team.exe](https://github.com/KallosLaszlo/game-dev-team/releases/latest/download/Game-dev-team.exe)** · [all versions](https://github.com/KallosLaszlo/game-dev-team/releases)
 
-![The start page: new game, a team for a game you already have, or open a project](images/en/start.png)
+![The start page: a new game, or a team for a game you already have](images/en/start.png)
 
 **On this page:** [What you need](#what-you-need) · [First start](#first-start-step-by-step) · [Talking to the team](#talking-to-the-team) · [Every day](#every-day-the-page-of-your-project) · [The map of your code](#the-map-of-your-code) · [Going back](#something-broke-go-back) · [The team](#the-team) · [For advanced users](#for-advanced-users) · [Questions](#questions)
 
@@ -31,9 +31,10 @@ Windows shows a blue "Windows protected your PC" window the first time. Click **
 
 ### 2. Say what you want to do
 
-- **I am starting a new game:** you type a name, and the program makes a folder for it.
-- **I already have a game and want a team for it:** you choose the folder that your game engine opens.
-- **I want to open the team of a project:** for later, when a team is already set up.
+- **I am starting a new game:** press *Let's begin* and type a name; the program makes a folder for it.
+- **I already have a game and want a team for it:** press *Choose the folder* and choose the folder that your game engine opens.
+
+Later your projects stand here on top, and you start or open them with one click.
 
 ### 3. Choose the engine
 
@@ -96,7 +97,7 @@ Good requests are small and say what you want to see: "the enemy should stop whe
 
 ### From the Claude app too
 
-With Remote Control switched on (in the wizard or in the detailed settings) you can talk to the lead in the Claude app too, on your computer and on your phone, not only in the Herdr window. Open the Code part of the app, or [claude.ai/code](https://claude.ai/code) in a browser, and choose the name of your game that ends in `-lead`. The program shows the exact name.
+With Remote Control switched on (in the wizard, or beside **Claude app** on the Extras page) you can talk to the lead in the Claude app too, on your computer and on your phone, not only in the Herdr window. Open the Code part of the app, or [claude.ai/code](https://claude.ai/code) in a browser, and choose the name of your game that ends in `-lead`. The program shows the exact name.
 
 This needs a Claude subscription; it does not work with an API key. The team works on your computer, so that has to stay on.
 
@@ -114,32 +115,32 @@ Calls are a feature of the Claude app itself and still a beta, so you may not ha
 
 ## Every day: the page of your project
 
-![The page of a project: start and stop, who works on what, how much of the Claude limits is used, the programs that start with the team, and the live map of the code on the right](images/en/project.png)
+![The overview of a project: the team at work, who does what, how much of the Claude limits is used, and the live map of the code on the right](images/en/project.png)
 
-Open the exe, choose "I want to open the team of a project", then your game. Here you can:
+Open the exe and press **Open** beside your project. On the left you find its four pages:
 
-- **start and stop** the team. The work is kept, and you go on from there next time.
-- see **who works on what**
-- see **how much each member has used**, and where your Claude limits stand, see [below](#how-much-has-the-team-used)
-- tick which **programs start together with the team**: the game engine, Blender, or any other
-- watch **the map of the code** on the right while the team works, see [below](#the-map-of-your-code)
-- **save** the game or **go back** to an earlier state
-- **connect Blender** to the team
-- **add voices** to the team, see [below](#voices-and-sound-effects-elevenlabs)
-- open the **detailed settings**
-- make an **error report** if you need help
+- **Overview:** start and stop the team, see who works on what, and how much has been used. When a member needs your permission, it says so on top.
+- **Team:** who works for you, with which model, see [below](#changing-the-team).
+- **Saved states:** save the game or go back to an earlier state, see [below](#something-broke-go-back).
+- **Extras:** Blender, voices, Tripo, the Claude app, the map of the code, and the programs that open together with the team (the game engine, Blender, or any other). The **detailed settings** and the **error report** are here too.
 
-The icon on your desktop starts the team directly.
+The work is kept when you stop the team, and you go on from there next time. The icon on your desktop starts the team directly.
+
+If you like it darker, press **Dark look** at the bottom left.
+
+![The same page in the dark look](images/en/dark.png)
 
 ## How much has the team used?
 
-The page of your project shows it under **Usage**:
+![The limits, the tokens of every member and the calendar of the days](images/en/usage.png)
+
+The overview shows it:
 
 - **5-hour limit** and **weekly limit:** how much of your Claude plan is used up, and when it starts again. Everything you use Claude for counts, not only the team. Claude has no daily limit.
-- **Every member's share** of what the team has used today, so you see who needs the most.
-- **Memory:** how much a member keeps in mind right now. It is emptied for a new task.
+- **The tokens of every member**, since the team was started and in the whole project, so you see who needs the most.
+- **Use per day:** one square is one day; the stronger its color, the more tokens were used. Hold the mouse over a day to see the number.
 
-The numbers appear after the team's first answer. Claude tells the limits only with a subscription, not with an API key.
+The program counts the tokens from the logs of Claude Code on your computer. Claude Code deletes old logs after a while; what the program has counted once, it remembers. The numbers appear after the team's first answer. Claude tells the limits only with a subscription, not with an API key.
 
 ## The map of your code
 
@@ -151,15 +152,17 @@ It is not only something to look at: the lead and the members ask the same map b
 
 You do not have to do anything for it. In a game you already have, the program maps the code by itself the next time you save or start the team. The first time it downloads one more program (about 47 MB). A big project can take a few minutes, and the team can work meanwhile.
 
-If you do not want it, take out the tick **A map of the code** in the detailed settings.
+If you do not want it, take out the tick **A map of the code** in the detailed settings. You switch it on again on the **Extras** page.
 
 ## Something broke? Go back
 
 The program saves the state of your game every time the team starts, and whenever you press **Save now**. If something went wrong:
 
 1. Close the game engine.
-2. Choose a saved state in the list, for example the one from yesterday evening.
-3. Press **Go back to the selected state**.
+2. Open **Saved states** and find the one you need, for example from yesterday evening.
+3. Press **Go back to this** beside it.
+
+![The saved states of a project, each with a button to go back to it](images/en/saves.png)
 
 The present state is saved first, so you can undo this too. All saved states stay on your computer. What your engine makes again by itself (caches, builds) is not part of them.
 
@@ -182,15 +185,19 @@ In the small team the lead puts the finished parts together. Two helpers for qui
 
 ### Changing the team
 
-![The detailed settings: members, models, number of developers](images/en/settings.png)
+![The Team page: a switch and a model for every member, and the number of developers](images/en/team.png)
 
-In the **detailed settings** you tick the members you need, choose their models and the number of developers. With "+ New member..." you can make up your own, for example somebody for the story line: give a name and one or two sentences about the job, and Claude Code writes the detailed description.
+On the **Team** page you switch on the members you need, choose their models and the number of developers, then press **Save**. With **New member** you can make up your own, for example somebody for the story line: give a name and one or two sentences about the job, and Claude Code writes the detailed description.
 
-"Newest" always means the newest model of the family: when a new one comes out, open the detailed settings again and save.
+"Newest" always means the newest model of the family: when a new one comes out, press **Save** on the Team page again.
 
 **Every new task starts with a clean head.** Before a member gets a task that has nothing to do with its last one, its conversation is emptied, so old work does not confuse it and does not use up your plan. When the lead sends it back to the same work, it keeps what it knows.
 
-**You can change the team while it runs.** After "Save and start" only the members the change concerns start again. A member that is working finishes its task and changes with the next one. The lead changes when nobody has a task, and your conversation is kept. If you have to wait for that, the page of the project shows a note and a button.
+**You can change the team while it runs.** After you save, only the members the change concerns start again. A member that is working finishes its task and changes with the next one. The lead changes when nobody has a task, and your conversation is kept. If you have to wait for that, the overview shows a note and a button.
+
+The **detailed settings** (on the Extras page) hold the rest: folders of the members, language of the team, documentation and more.
+
+![The detailed settings](images/en/settings.png)
 
 ### 3D models
 
@@ -199,9 +206,9 @@ In the **detailed settings** you tick the members you need, choose their models 
 
 ### Blender: the program installs and connects it
 
-Tick **Editing 3D models (Blender)** in the wizard. If you already have a team, open the page of your project and press **Connect Blender**.
+Tick **Editing 3D models (Blender)** in the wizard. If you already have a team, open the **Extras** page of your project and press **Add** beside Blender (**Connect Blender** if the member is in the team already).
 
-![The page of a project: the Blender part shows whether the connection works](images/en/blender.png)
+![The Extras page: the Blender part shows whether the connection works](images/en/more.png)
 
 The program does this for you and skips what is already done:
 
@@ -220,7 +227,7 @@ If Blender is open, first save your work in it and close it. Later the team memb
 3. On the **System** tab, in the **Network** part, tick **Allow Online Access**.
 4. On the **Get Extensions** tab, top right: **Repositories → + → Add Remote Repository**. The address is `https://lab.blender.org/`, then **Create**.
 5. Search for `MCP` (made by Blender Lab) and press **Install**.
-6. Restart Blender, then press **Connect Blender** on the page of your project. If all is well it says "Connected: Blender is open and answers".
+6. Restart Blender, then press **Connect Blender** on the Extras page of your project. If all is well it says "Connected: Blender is open and answers".
 
 You do not have to edit any file.
 
@@ -236,11 +243,11 @@ The sound engineer turns the dialogue of your game into speech and makes sound e
 2. **Plan:** the page says what each one is enough for. There is a free one to start with, but you may not earn money with the sound made that way. You can subscribe only on the page of ElevenLabs.
 3. **Connection:** your browser opens, you sign in and click **Authorize**. There is no key to copy, and the program never sees your password or card number.
 
-**You already have a team?** Open the page of your project and press **Add voices to the team**. You do not have to stop a running team for that.
+**You already have a team?** Open the **Extras** page of your project and press **Add** beside ElevenLabs. You do not have to stop a running team for that.
 
 Then tell the lead who should speak, for example: "Give the old miner a voice!"
 
-- You get two or three samples for every character, and you choose. The button **Listen to the voices** on the page of your project plays the samples and the finished lines.
+- You get two or three samples for every character, and you choose. The button **Listen to the voices** on the Extras page plays the samples and the finished lines.
 - Only new and changed lines are recorded; the finished ones do not cost anything again.
 - Before a larger batch (more than 2,000 characters) the team tells you how much it needs, and waits for your yes.
 - It does not imitate real people or characters from other works.
@@ -288,6 +295,12 @@ The members change files and run commands in the folder of your project without 
 
 The program itself uploads nothing. The agents are Claude Code sessions, so what they read of your project goes to Anthropic, as with any use of Claude Code. If you use the sound engineer, the lines to be spoken and the descriptions of the sounds go to ElevenLabs; with Tripo, the descriptions and pictures of the models go to Tripo.
 
+### Whose work is in the program?
+
+The exe holds one part that is not ours: Microsoft Edge WebView2, which shows the map of the code. Its licence can be read in the program, under **About and licences**. The other programs are not in the exe. The setup downloads them from their makers when they are needed, and their own terms apply: Git for Windows, jq, Claude Code, Herdr, Blender with the MCP add-on of Blender Lab, and codebase-memory-mcp.
+
+Claude and Claude Code are names of Anthropic; Godot, Unity, Unreal Engine, Blender, Tripo and ElevenLabs belong to their owners. This program is made by an independent developer and none of them has checked or endorsed it.
+
 ### What is the program behind the code map?
 
 It is [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp), a free, open-source program (MIT). It runs on your computer, and the map stays there too. It is in the folder `%LOCALAPPDATA%\claude-herder-team\codemap`; if Windows does not let it keep its data there, it uses `C:\claude-herder-team`.
@@ -300,7 +313,7 @@ Wait until your plan renews, or work with a smaller team. The page of your proje
 
 ### How do I get the new version?
 
-The exe tells you when there is one and replaces itself at the press of a button. On the page of a project it then offers to update the files of the team too. You do not have to stop a running team for that.
+The exe looks for one when it starts, and at most once an hour while you are using it. It tells you when there is one and replaces itself at the press of a button. On the page of a project it then offers to update the files of the team too. You do not have to stop a running team for that.
 
 ### A team member is stuck
 
@@ -308,7 +321,7 @@ You do not have to stop anything. When a command hangs, the team asks the member
 
 ### Something does not work
 
-Open the page of your project and press **Make an error report**. It puts a text file on your desktop with versions, settings and the last log lines. It is not sent anywhere; your Windows user name, e-mail addresses and what looks like a password are masked, but read it before you share it. Then [open an issue](https://github.com/KallosLaszlo/game-dev-team/issues/new) and drag the file into it.
+Open the **Extras** page of your project and press **Make an error report**. It puts a text file on your desktop with versions, settings and the last log lines. It is not sent anywhere; your Windows user name, e-mail addresses and what looks like a password are masked, but read it before you share it. Then [open an issue](https://github.com/KallosLaszlo/game-dev-team/issues/new) and drag the file into it.
 
 ---
 

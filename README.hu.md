@@ -10,7 +10,7 @@ A kezdéshez nem kell programozni tudnod, és GitHub-fiók sem kell: egy varázs
 
 **[Game-dev-team.exe letöltése](https://github.com/KallosLaszlo/game-dev-team/releases/latest/download/Game-dev-team.exe)** · [összes verzió](https://github.com/KallosLaszlo/game-dev-team/releases)
 
-![A kezdőlap: új játék, csapat egy meglévő játékhoz, vagy egy projekt megnyitása](images/hu/start.png)
+![A kezdőlap: új játék, vagy csapat egy meglévő játékhoz](images/hu/start.png)
 
 **Ezen az oldalon:** [Mi kell hozzá](#mi-kell-hozzá) · [Első indítás](#első-indítás-lépésről-lépésre) · [Beszélgetés a csapattal](#beszélgetés-a-csapattal) · [Mindennapi használat](#mindennapi-használat-a-projekt-lapja) · [A kódod térképe](#a-kódod-térképe) · [Visszaállás](#valami-elromlott-állj-vissza) · [A csapat](#a-csapat) · [Haladóknak](#haladóknak) · [Kérdések](#kérdések)
 
@@ -31,9 +31,10 @@ Első alkalommal a Windows egy kék figyelmeztető ablakot mutat. Kattints a **T
 
 ### 2. Mondd meg, mit szeretnél
 
-- **Új játékot kezdek:** beírsz egy nevet, és a program készít neki egy mappát.
-- **Van már játékom, csapatot kérek hozzá:** kiválasztod azt a mappát, amelyet a játékmotor megnyit.
-- **Meglévő projektem csapatát nyitom meg:** későbbre, amikor már be van állítva a csapat.
+- **Új játékot kezdek:** nyomd meg a *Kezdjük* gombot, és írj be egy nevet; a program készít neki egy mappát.
+- **Van már játékom, csapatot kérek hozzá:** nyomd meg a *Mappa kiválasztása* gombot, és válaszd ki azt a mappát, amelyet a játékmotor megnyit.
+
+Később itt, legfelül lesznek a projektjeid, és egy kattintással elindítod vagy megnyitod őket.
 
 ### 3. Válassz játékmotort
 
@@ -96,7 +97,7 @@ A jó kérés kicsi, és azt írja le, mit szeretnél látni: „az ellenfél á
 
 ### A Claude appból is
 
-Ha bekapcsolod a Remote Controlt (a varázslóban vagy a részletes beállításokban), a csapatvezetővel a Claude appban is beszélhetsz, a gépeden és a telefonodon, nem csak a Herdr ablakában. Nyisd meg az app Code részét, vagy böngészőben a [claude.ai/code](https://claude.ai/code) oldalt, és a listában válaszd a játékod nevét, amely `-lead` végződésű. A pontos nevet a program is kiírja.
+Ha bekapcsolod a Remote Controlt (a varázslóban, vagy a Kiegészítők lapon a **Claude app** mellett), a csapatvezetővel a Claude appban is beszélhetsz, a gépeden és a telefonodon, nem csak a Herdr ablakában. Nyisd meg az app Code részét, vagy böngészőben a [claude.ai/code](https://claude.ai/code) oldalt, és a listában válaszd a játékod nevét, amely `-lead` végződésű. A pontos nevet a program is kiírja.
 
 Claude előfizetés kell hozzá, API-kulccsal nem működik. A csapat a te gépeden dolgozik, ezért annak bekapcsolva kell maradnia.
 
@@ -114,32 +115,32 @@ A hívás a Claude app saját funkciója, még próbaváltozat, ezért nem bizto
 
 ## Mindennapi használat: a projekt lapja
 
-![Egy projekt lapja: indítás és leállítás, ki min dolgozik, hol tart a Claude-keret, mi indul a csapattal, jobb oldalt pedig a kód élő térképe](images/hu/project.png)
+![Egy projekt áttekintése: dolgozik a csapat, ki min dolgozik, hol tart a Claude-keret, jobb oldalt pedig a kód élő térképe](images/hu/project.png)
 
-Nyisd meg az exét, válaszd a „Meglévő projektem csapatát nyitom meg” lehetőséget, aztán a játékodat. Itt:
+Nyisd meg az exét, és nyomd meg a projekted mellett a **Megnyitás** gombot. Bal oldalt négy lapot találsz:
 
-- **elindíthatod és leállíthatod** a csapatot. A munka megmarad, legközelebb onnan folytatjátok.
-- látod, **ki min dolgozik**
-- látod, **melyik csapattag mennyit fogyasztott**, és hol tart a Claude-kereted, lásd [lent](#mennyit-fogyasztott-a-csapat)
-- bepipálhatod, **mi induljon a csapattal együtt**: a játékmotor, a Blender vagy bármi más
-- jobb oldalt nézheted **a kód térképét**, miközben a csapat dolgozik, lásd [lent](#a-kódod-térképe)
-- **mentést** készíthetsz a játékról, vagy **visszaállhatsz** egy korábbi állapotra
-- **összekötheted a Blendert** a csapattal
-- **hangokat adhatsz** a csapathoz, lásd [lent](#beszéd-és-hangeffektek-elevenlabs)
-- megnyithatod a **részletes beállításokat**
-- **hibajelentést** készíthetsz, ha segítség kell
+- **Áttekintés:** elindítod és leállítod a csapatot, látod, ki min dolgozik, és mennyi fogyott. Ha egy csapattag engedélyt kér tőled, az itt legfelül látszik.
+- **Csapat:** ki dolgozzon neked és melyik modellel, lásd [lent](#a-csapat-módosítása).
+- **Mentések:** elmented a játékot, vagy visszaállsz egy korábbi állapotra, lásd [lent](#valami-elromlott-állj-vissza).
+- **Kiegészítők:** Blender, hangok, Tripo, a Claude app, a kód térképe és a csapattal együtt nyíló programok (a játékmotor, a Blender vagy bármi más). Itt vannak a **részletes beállítások** és a **hibajelentés** is.
 
-Az asztali ikon közvetlenül a csapatot indítja.
+Ha leállítod a csapatot, a munka megmarad, legközelebb onnan folytatjátok. Az asztali ikon közvetlenül a csapatot indítja.
+
+Ha sötétebben szereted, bal oldalt lent nyomd meg a **Sötét felület** gombot.
+
+![Ugyanez a lap sötét felülettel](images/hu/dark.png)
 
 ## Mennyit fogyasztott a csapat?
 
-A projekt lapján a **Fogyasztás** résznél látod:
+![A keretek, a csapattagok tokenjei és a napok naptára](images/hu/usage.png)
+
+Az áttekintésen látod:
 
 - **5 órás keret** és **heti keret:** mennyit használtál el a Claude-előfizetésedből, és mikor újul meg. Ebbe minden Claude-használatod beleszámít, nem csak a csapaté. Napi keret a Claude-nál nincs.
-- **A csapattagok részesedése** a csapat mai fogyasztásából: látod, ki használja a legtöbbet.
-- **Memória:** mennyit tart éppen fejben egy csapattag. Új feladatnál kiürül.
+- **A csapattagok tokenjei** az indítás óta és az egész projektben: látod, ki használja a legtöbbet.
+- **Napi fogyasztás:** egy négyzet egy nap; minél erősebb a színe, annál több token fogyott. Vidd az egeret egy nap fölé, és látod a számot.
 
-A számok a csapat első válasza után jelennek meg. A keretet a Claude csak előfizetésnél adja meg, API kulcsnál nem.
+A program a Claude Code naplóiból számolja a tokeneket, a gépeden. A régi naplókat a Claude Code egy idő után törli; amit a program egyszer megszámolt, az megmarad. A számok a csapat első válasza után jelennek meg. A keretet a Claude csak előfizetésnél adja meg, API kulcsnál nem.
 
 ## A kódod térképe
 
@@ -151,15 +152,17 @@ Nem csak nézni való: a csapatvezető és a csapattagok ugyanezt a térképet k
 
 Neked nincs vele teendőd. Meglévő játéknál a program magától feltérképezi a kódot, amikor legközelebb mentesz vagy elindítod a csapatot. Első alkalommal ehhez letölt még egy programot (kb. 47 MB). Nagy projektnél ez néhány perc is lehet, a csapat közben már dolgozhat.
 
-Ha nem kéred, vedd ki a pipát **A kód térképe** sorból a részletes beállításokban.
+Ha nem kéred, vedd ki a pipát **A kód térképe** sorból a részletes beállításokban. Visszakapcsolni a **Kiegészítők** lapon tudod.
 
 ## Valami elromlott? Állj vissza
 
 A program a csapat minden indításakor elmenti a játékod állapotát, és akkor is, amikor megnyomod a **Mentés most** gombot. Ha valami félresikerült:
 
 1. Zárd be a játékmotort.
-2. Válassz egy mentést a listából, például a tegnap estit.
-3. Nyomd meg a **Visszaállás a kijelölt mentésre** gombot.
+2. Nyisd meg a **Mentések** lapot, és keresd meg, amelyik kell, például a tegnap estit.
+3. Nyomd meg mellette a **Visszaállok erre** gombot.
+
+![Egy projekt mentései, mindegyik mellett a visszaállás gombjával](images/hu/saves.png)
 
 A mostani állapotot a program előbb elmenti, így ezt is vissza tudod csinálni. Minden mentés a gépeden marad. Amit a játékmotor magától újra elkészít (gyorsítótárak, buildek), az nincs benne.
 
@@ -182,15 +185,19 @@ A kis csapatban a csapatvezető rakja össze a kész részeket. Két segéd mind
 
 ### A csapat módosítása
 
-![Részletes beállítások: csapattagok, modellek, fejlesztők száma](images/hu/settings.png)
+![A Csapat lap: minden csapattagnak kapcsolója és modellje van, és itt a fejlesztők száma is](images/hu/team.png)
 
-A **részletes beállításokban** kipipálod, kire van szükséged, és kiválasztod a modelleket meg a fejlesztők számát. Az „+ Új csapattag...” gombbal sajátot is kitalálhatsz, például egy story line felelőst: megadod a nevét és egy-két mondatban a feladatát, a részletes leírást pedig megírja a Claude Code.
+A **Csapat** lapon bekapcsolod, kire van szükséged, kiválasztod a modelleket meg a fejlesztők számát, aztán megnyomod a **Mentés** gombot. Az **Új csapattag** gombbal sajátot is kitalálhatsz, például egy story line felelőst: megadod a nevét és egy-két mondatban a feladatát, a részletes leírást pedig megírja a Claude Code.
 
-A „legújabb” mindig a család legújabb modellje: ha kijön egy új, nyisd meg újra a részletes beállításokat, és ments.
+A „legújabb” mindig a család legújabb modellje: ha kijön egy új, nyomd meg újra a **Mentés** gombot a Csapat lapon.
 
 **Minden új feladat tiszta lappal indul.** Mielőtt egy csapattag olyan feladatot kap, amelynek nincs köze az előzőhöz, a program kiüríti a beszélgetését, így a régi munka nem zavarja meg, és a keretedet sem fogyasztja. Ha a csapatvezető ugyanahhoz a munkához küldi vissza, megmarad, amit tud.
 
-**Akkor is módosíthatsz, amikor a csapat fut.** A „Mentés és indítás” gomb után csak azok a csapattagok indulnak újra, akiket a változás érint. Aki épp dolgozik, befejezi a feladatát, és a következőnél vált át. A csapatvezető akkor vált át, amikor senkinek nincs feladata, és a beszélgetésed megmarad. Ha rá várni kell, a projekt lapján egy üzenet és egy gomb jelzi.
+**Akkor is módosíthatsz, amikor a csapat fut.** Mentés után csak azok a csapattagok indulnak újra, akiket a változás érint. Aki épp dolgozik, befejezi a feladatát, és a következőnél vált át. A csapatvezető akkor vált át, amikor senkinek nincs feladata, és a beszélgetésed megmarad. Ha rá várni kell, az áttekintésen egy üzenet és egy gomb jelzi.
+
+Minden más a **részletes beállításokban** van (a Kiegészítők lapról nyílik): a csapattagok mappái, a csapat nyelve, a dokumentáció és a többi.
+
+![A részletes beállítások](images/hu/settings.png)
 
 ### 3D modellek
 
@@ -199,9 +206,9 @@ A „legújabb” mindig a család legújabb modellje: ha kijön egy új, nyisd 
 
 ### Blender: a program telepíti és összeköti
 
-Pipáld be a varázslóban a **3D modellek szerkesztése (Blender)** sort. Ha már van csapatod, nyisd meg a projekt lapját, és nyomd meg a **Blender összekötése** gombot.
+Pipáld be a varázslóban a **3D modellek szerkesztése (Blender)** sort. Ha már van csapatod, nyisd meg a projekted **Kiegészítők** lapját, és nyomd meg a Blender melletti **Hozzáadás** gombot (ha a csapattag már megvan, a **Blender összekötése** gombot).
 
-![A projekt lapja: a Blender rész megmutatja, hogy él-e a kapcsolat](images/hu/blender.png)
+![A Kiegészítők lap: a Blender rész megmutatja, hogy él-e a kapcsolat](images/hu/more.png)
 
 A program ezeket csinálja meg helyetted, és kihagyja, ami már kész:
 
@@ -220,7 +227,7 @@ Ha a Blender nyitva van, előbb mentsd el benne a munkádat, és zárd be. Kés�
 3. A **System** lap **Network** részében pipáld be az **Allow Online Access** sort.
 4. A **Get Extensions** lapon, jobbra fent: **Repositories → + → Add Remote Repository**. A címhez ezt írd: `https://lab.blender.org/`, majd **Create**.
 5. Keress rá erre: `MCP` (a készítője a Blender Lab), és nyomd meg az **Install** gombot.
-6. Indítsd újra a Blendert, aztán a projekt lapján nyomd meg a **Blender összekötése** gombot. Ha minden rendben, ezt írja: „Összekötve: a Blender nyitva van, és válaszol”.
+6. Indítsd újra a Blendert, aztán a projekted **Kiegészítők** lapján nyomd meg a **Blender összekötése** gombot. Ha minden rendben, ezt írja: „Összekötve: a Blender nyitva van, és válaszol”.
 
 Fájlt nem kell szerkesztened.
 
@@ -236,11 +243,11 @@ A hangmérnök a játékod párbeszédeiből beszédet készít, és hangeffekte
 2. **Csomag:** a lap leírja, melyik mire elég. Van ingyenes is, kezdésnek jó, de az így készült hanggal nem kereshetsz pénzt. Előfizetni csak az ElevenLabs oldalán tudsz.
 3. **Összekötés:** megnyílik a böngésződ, bejelentkezel, és az **Authorize** gombra kattintasz. Kulcsot nem kell másolnod, a jelszavadat és a kártyaszámodat a program soha nem látja.
 
-**Már van csapatod?** Nyisd meg a projekt lapját, és nyomd meg a **Hangok hozzáadása a csapathoz** gombot. A futó csapatot nem kell hozzá leállítanod.
+**Már van csapatod?** Nyisd meg a projekted **Kiegészítők** lapját, és nyomd meg az ElevenLabs melletti **Hozzáadás** gombot. A futó csapatot nem kell hozzá leállítanod.
 
 Ezután írd meg a csapatvezetőnek, ki szólaljon meg, például: „Adj hangot az öreg bányásznak!”
 
-- Szereplőnként két-három mintát kapsz, és te választasz. A mintákat és a kész mondatokat a projekt lapján a **Hangok meghallgatása** gombbal hallgathatod meg.
+- Szereplőnként két-három mintát kapsz, és te választasz. A mintákat és a kész mondatokat a Kiegészítők lapon a **Hangok meghallgatása** gombbal hallgathatod meg.
 - Csak az új és a megváltozott mondatokat veszi fel, a készek nem kerülnek újra pénzbe.
 - Nagyobb adag előtt (2000 karakter fölött) a csapat megmondja, mennyi kell hozzá, és megvárja, hogy rábólints.
 - Valódi embereket és más művek szereplőit nem utánozza.
@@ -288,6 +295,12 @@ A csapattagok a projekted mappájában fájlokat módosítanak és parancsokat f
 
 Maga a program semmit nem tölt fel. Az ügynökök Claude Code sessionök, tehát amit a projektedből elolvasnak, az eljut az Anthropichoz, mint a Claude Code bármilyen használatakor. Ha használod a hangmérnököt, a felolvasandó mondatok és a hangok leírásai az ElevenLabshez kerülnek; a Tripónál a modellek leírásai és képei a Tripóhoz.
 
+### Kinek a munkája van a programban?
+
+Az exében egyetlen idegen rész van: a Microsoft Edge WebView2, ez mutatja a kód térképét. A licencét a programban, a **Névjegy és licencek** alatt olvashatod. A többi program nincs benne az exében. A telepítő a készítőjüktől tölti le őket, amikor szükség van rájuk, és mindegyikre a saját feltételei érvényesek: Git for Windows, jq, Claude Code, Herdr, a Blender a Blender Lab MCP kiegészítőjével, és a codebase-memory-mcp.
+
+A Claude és a Claude Code név az Anthropicé; a Godot, a Unity, az Unreal Engine, a Blender, a Tripo és az ElevenLabs a tulajdonosaiké. Ezt a programot egy független fejlesztő készíti, egyikük sem ellenőrizte vagy támogatja.
+
 ### Milyen program készíti a kód térképét?
 
 A [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp), egy ingyenes, nyílt forrású program (MIT). A te gépeden fut, és a térkép is ott marad. A helye: `%LOCALAPPDATA%\claude-herder-team\codemap`; ha a Windows ott nem engedi tárolni az adatait, akkor `C:\claude-herder-team`.
@@ -300,7 +313,7 @@ Várd meg, amíg megújul, vagy dolgozz kisebb csapattal. A projekted lapja megm
 
 ### Hogyan kapom meg az új verziót?
 
-Az exe szól, ha van új, és egy gombra lecseréli magát. A projekt lapján ezután felajánlja a csapat fájljainak frissítését is. A futó csapatot ehhez nem kell leállítanod.
+Az exe induláskor megnézi, van-e új, és amíg használod, utána is óránként legfeljebb egyszer. Ha van, szól, és egy gombra lecseréli magát. A projekt lapján ezután felajánlja a csapat fájljainak frissítését is. A futó csapatot ehhez nem kell leállítanod.
 
 ### Egy csapattag elakadt
 
@@ -308,7 +321,7 @@ Nem kell semmit leállítanod. Ha egy parancs beragad egy csapattagnál, a csapa
 
 ### Valami nem működik
 
-Nyisd meg a projekted lapját, és nyomd meg a **Hibajelentés készítése** gombot. Egy szövegfájlt tesz az asztalodra a verziókkal, a beállításokkal és a napló végével. Nem küldi el sehova; a Windows-felhasználóneved, az e-mail címek és a jelszónak látszó részek helyén jelölés van, de nézd át, mielőtt megosztod. Utána [nyiss egy issue-t](https://github.com/KallosLaszlo/game-dev-team/issues/new), és húzd bele a fájlt.
+Nyisd meg a projekted **Kiegészítők** lapját, és nyomd meg a **Hibajelentés készítése** gombot. Egy szövegfájlt tesz az asztalodra a verziókkal, a beállításokkal és a napló végével. Nem küldi el sehova; a Windows-felhasználóneved, az e-mail címek és a jelszónak látszó részek helyén jelölés van, de nézd át, mielőtt megosztod. Utána [nyiss egy issue-t](https://github.com/KallosLaszlo/game-dev-team/issues/new), és húzd bele a fájlt.
 
 ---
 
