@@ -326,7 +326,7 @@ Ha a kép nem jelenik meg az ablakban, a gombbal a böngészőben nyithatod meg.
 
 ### Kis feladatokra is sok tokent használ a csapat
 
-Nézd meg a projektedben a `CLAUDE.md` fájlt. Ezt minden csapattag minden feladatnál végigolvassa, ezért rövidnek kell lennie: nagyjából 200 sornak. Ha nagyon hosszúra nőtt, a csapatvezető szól, és felajánlja, hogy rendbe teszi; a régi változat megmarad.
+Nézd meg a projektedben a `CLAUDE.md` fájlt. Ezt minden csapattag minden feladatnál végigolvassa, ezért rövidnek kell lennie: nagyjából 200 sornak. Ha nagyon hosszúra nőtt, a csapatvezető a csapat indulásakor szól, és a projekt lapján is megjelenik egy jelzés a **Rendbe teteti** gombbal. A régi változat megmarad.
 
 ### Azt írja, hogy elfogyott a keret
 

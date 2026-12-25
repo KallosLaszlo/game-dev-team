@@ -326,7 +326,7 @@ If the picture does not appear in the window, press the button that opens it in 
 
 ### The team uses a lot of tokens for small tasks
 
-Look at the `CLAUDE.md` file in your project. Every member reads all of it with every task, so it should be short: about 200 lines. If it has grown very long, the lead tells you and offers to sort it; the old version is kept.
+Look at the `CLAUDE.md` file in your project. Every member reads all of it with every task, so it should be short: about 200 lines. If it has grown very long, the lead tells you when the team starts, and the page of the project shows it with the button **Have it sorted**. The old version is kept.
 
 ### It says my usage has run out
 
