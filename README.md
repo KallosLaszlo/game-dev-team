@@ -191,6 +191,8 @@ In the small team the lead puts the finished parts together. Two helpers for qui
 
 On the **Team** page you switch on the members you need, choose their models and the number of developers, then press **Save**. With **New member** you can make up your own, for example somebody for the story line: give a name and one or two sentences about the job, and Claude Code writes the detailed description. Beside your own members there are buttons to edit and to delete them. Deleting works at once; the work and the branch of the member stay.
 
+**Say once how somebody should work.** Tell the lead, for example: "the developers always write a test", or "Blender models stay under 2000 faces". The lead writes it into the file of that member, and the member gets it at the start of every task. The files are in the `.team/members` folder of your project (`claude_dev.md` for the developers, `claude_all.md` for everybody), and you can edit them by hand.
+
 "Newest" always means the newest model of the family: when a new one comes out, press **Save** on the Team page again.
 
 **Every new task starts with a clean head.** Before a member gets a task that has nothing to do with its last one, its conversation is emptied, so old work does not confuse it and does not use up your plan. When the lead sends it back to the same work, it keeps what it knows.
@@ -321,6 +323,10 @@ Claude and Claude Code are names of Anthropic; Godot, Unity, Unreal Engine, Blen
 It is [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp), a free, open-source program (MIT). It runs on your computer, and the map stays there too. It is in the folder `%LOCALAPPDATA%\claude-herder-team\codemap`; if Windows does not let it keep its data there, it uses `C:\claude-herder-team`.
 
 If the picture does not appear in the window, press the button that opens it in your browser. The team can use the map either way.
+
+### The team uses a lot of tokens for small tasks
+
+Look at the `CLAUDE.md` file in your project. Every member reads all of it with every task, so it should be short: about 200 lines. If it has grown very long, the lead tells you and offers to sort it; the old version is kept.
 
 ### It says my usage has run out
 

@@ -191,6 +191,8 @@ A kis csapatban a csapatvezető rakja össze a kész részeket. Két segéd mind
 
 A **Csapat** lapon bekapcsolod, kire van szükséged, kiválasztod a modelleket meg a fejlesztők számát, aztán megnyomod a **Mentés** gombot. Az **Új csapattag** gombbal sajátot is kitalálhatsz, például egy story line felelőst: megadod a nevét és egy-két mondatban a feladatát, a részletes leírást pedig megírja a Claude Code. A saját csapattagjaid mellett ott van a szerkesztés és a törlés gombja. A törlés azonnal érvényes; a csapattag munkája és branche megmarad.
 
+**Elég egyszer elmondanod, ki hogyan dolgozzon.** Szólj a csapatvezetőnek, például: „a fejlesztők mindig írjanak tesztet”, vagy „a Blender-modellek maradjanak 2000 lap alatt”. Beírja az adott csapattag fájljába, és a csapattag minden feladata elején megkapja. A fájlok a projekted `.team/members` mappájában vannak (`claude_dev.md` a fejlesztőké, `claude_all.md` mindenkié), és kézzel is szerkesztheted őket.
+
 A „legújabb” mindig a család legújabb modellje: ha kijön egy új, nyomd meg újra a **Mentés** gombot a Csapat lapon.
 
 **Minden új feladat tiszta lappal indul.** Mielőtt egy csapattag olyan feladatot kap, amelynek nincs köze az előzőhöz, a program kiüríti a beszélgetését, így a régi munka nem zavarja meg, és a keretedet sem fogyasztja. Ha a csapatvezető ugyanahhoz a munkához küldi vissza, megmarad, amit tud.
@@ -321,6 +323,10 @@ A Claude és a Claude Code név az Anthropicé; a Godot, a Unity, az Unreal Engi
 A [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp), egy ingyenes, nyílt forrású program (MIT). A te gépeden fut, és a térkép is ott marad. A helye: `%LOCALAPPDATA%\claude-herder-team\codemap`; ha a Windows ott nem engedi tárolni az adatait, akkor `C:\claude-herder-team`.
 
 Ha a kép nem jelenik meg az ablakban, a gombbal a böngészőben nyithatod meg. A csapat mindkét esetben tudja használni a térképet.
+
+### Kis feladatokra is sok tokent használ a csapat
+
+Nézd meg a projektedben a `CLAUDE.md` fájlt. Ezt minden csapattag minden feladatnál végigolvassa, ezért rövidnek kell lennie: nagyjából 200 sornak. Ha nagyon hosszúra nőtt, a csapatvezető szól, és felajánlja, hogy rendbe teszi; a régi változat megmarad.
 
 ### Azt írja, hogy elfogyott a keret
 
