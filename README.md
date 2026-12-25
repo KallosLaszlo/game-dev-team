@@ -122,7 +122,7 @@ Open the exe and press **Open** beside your project. On the left you find its fo
 - **Overview:** start and stop the team, see who works on what, and how much has been used. When a member needs your permission, it says so on top.
 - **Team:** who works for you, with which model, see [below](#changing-the-team).
 - **Saved states:** save the game or go back to an earlier state, see [below](#something-broke-go-back).
-- **Extras:** Blender, voices, Tripo, the Claude app, the map of the code, and the programs that open together with the team (the game engine, Blender, or any other). The **detailed settings** and the **error report** are here too.
+- **Extras:** Blender, voices, Tripo, the Claude app, the map of the code, and the programs that open together with the team (the game engine, Blender, or any other). The **detailed settings** are here too.
 
 The work is kept when you stop the team, and you go on from there next time. The icon on your desktop starts the team directly.
 
@@ -189,7 +189,7 @@ In the small team the lead puts the finished parts together. Two helpers for qui
 
 ![The Team page: a switch and a model for every member, and the number of developers](images/en/team.png)
 
-On the **Team** page you switch on the members you need, choose their models and the number of developers, then press **Save**. With **New member** you can make up your own, for example somebody for the story line: give a name and one or two sentences about the job, and Claude Code writes the detailed description.
+On the **Team** page you switch on the members you need, choose their models and the number of developers, then press **Save**. With **New member** you can make up your own, for example somebody for the story line: give a name and one or two sentences about the job, and Claude Code writes the detailed description. Beside your own members there are buttons to edit and to delete them. Deleting works at once; the work and the branch of the member stay.
 
 "Newest" always means the newest model of the family: when a new one comes out, press **Save** on the Team page again.
 
@@ -336,7 +336,7 @@ You do not have to stop anything. When a command hangs, the team asks the member
 
 ### Something does not work
 
-Open the **Extras** page of your project and press **Make an error report**. It puts a text file on your desktop with versions, settings and the last log lines. It is not sent anywhere; your Windows user name, e-mail addresses and what looks like a password are masked, but read it before you share it. Then [open an issue](https://github.com/KallosLaszlo/game-dev-team/issues/new) and drag the file into it.
+Press **Error report** in the menu on the left (on the start page it is at the bottom: **Make an error report**). It puts a text file on your desktop with versions, settings and the last log lines. It is not sent anywhere; your Windows user name, e-mail addresses and what looks like a password are masked, but read it before you share it. Then [open an issue](https://github.com/KallosLaszlo/game-dev-team/issues/new) and drag the file into it.
 
 ---
 

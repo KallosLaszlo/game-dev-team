@@ -122,7 +122,7 @@ Nyisd meg az exét, és nyomd meg a projekted mellett a **Megnyitás** gombot. B
 - **Áttekintés:** elindítod és leállítod a csapatot, látod, ki min dolgozik, és mennyi fogyott. Ha egy csapattag engedélyt kér tőled, az itt legfelül látszik.
 - **Csapat:** ki dolgozzon neked és melyik modellel, lásd [lent](#a-csapat-módosítása).
 - **Mentések:** elmented a játékot, vagy visszaállsz egy korábbi állapotra, lásd [lent](#valami-elromlott-állj-vissza).
-- **Kiegészítők:** Blender, hangok, Tripo, a Claude app, a kód térképe és a csapattal együtt nyíló programok (a játékmotor, a Blender vagy bármi más). Itt vannak a **részletes beállítások** és a **hibajelentés** is.
+- **Kiegészítők:** Blender, hangok, Tripo, a Claude app, a kód térképe és a csapattal együtt nyíló programok (a játékmotor, a Blender vagy bármi más). Itt vannak a **részletes beállítások** is.
 
 Ha leállítod a csapatot, a munka megmarad, legközelebb onnan folytatjátok. Az asztali ikon közvetlenül a csapatot indítja.
 
@@ -189,7 +189,7 @@ A kis csapatban a csapatvezető rakja össze a kész részeket. Két segéd mind
 
 ![A Csapat lap: minden csapattagnak kapcsolója és modellje van, és itt a fejlesztők száma is](images/hu/team.png)
 
-A **Csapat** lapon bekapcsolod, kire van szükséged, kiválasztod a modelleket meg a fejlesztők számát, aztán megnyomod a **Mentés** gombot. Az **Új csapattag** gombbal sajátot is kitalálhatsz, például egy story line felelőst: megadod a nevét és egy-két mondatban a feladatát, a részletes leírást pedig megírja a Claude Code.
+A **Csapat** lapon bekapcsolod, kire van szükséged, kiválasztod a modelleket meg a fejlesztők számát, aztán megnyomod a **Mentés** gombot. Az **Új csapattag** gombbal sajátot is kitalálhatsz, például egy story line felelőst: megadod a nevét és egy-két mondatban a feladatát, a részletes leírást pedig megírja a Claude Code. A saját csapattagjaid mellett ott van a szerkesztés és a törlés gombja. A törlés azonnal érvényes; a csapattag munkája és branche megmarad.
 
 A „legújabb” mindig a család legújabb modellje: ha kijön egy új, nyomd meg újra a **Mentés** gombot a Csapat lapon.
 
@@ -336,7 +336,7 @@ Nem kell semmit leállítanod. Ha egy parancs beragad egy csapattagnál, a csapa
 
 ### Valami nem működik
 
-Nyisd meg a projekted **Kiegészítők** lapját, és nyomd meg a **Hibajelentés készítése** gombot. Egy szövegfájlt tesz az asztalodra a verziókkal, a beállításokkal és a napló végével. Nem küldi el sehova; a Windows-felhasználóneved, az e-mail címek és a jelszónak látszó részek helyén jelölés van, de nézd át, mielőtt megosztod. Utána [nyiss egy issue-t](https://github.com/KallosLaszlo/game-dev-team/issues/new), és húzd bele a fájlt.
+Nyomd meg bal oldalt a menüben a **Hibajelentés** sort (a kezdőlapon alul van: **Hibajelentés készítése**). Egy szövegfájlt tesz az asztalodra a verziókkal, a beállításokkal és a napló végével. Nem küldi el sehova; a Windows-felhasználóneved, az e-mail címek és a jelszónak látszó részek helyén jelölés van, de nézd át, mielőtt megosztod. Utána [nyiss egy issue-t](https://github.com/KallosLaszlo/game-dev-team/issues/new), és húzd bele a fájlt.
 
 ---
 
