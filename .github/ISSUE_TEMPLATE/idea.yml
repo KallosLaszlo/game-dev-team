@@ -1,0 +1,21 @@
+name: Idea
+description: Something that would make the program better. You can write in English, Hungarian or German.
+title: "Idea: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What is your idea?
+      description: Mi az ötleted? · Was ist deine Idee?
+    validations:
+      required: true
+  - type: textarea
+    id: before
+    attributes:
+      label: What would it be good for?
+      description: Mire lenne jó? · Wofür wäre das gut?
+  - type: input
+    id: version
+    attributes:
+      label: Version

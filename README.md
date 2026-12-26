@@ -344,7 +344,13 @@ You do not have to stop anything. When a command hangs, the team asks the member
 
 ### Something does not work
 
-Press **Error report** in the menu on the left (on the start page it is at the bottom: **Make an error report**). It puts a text file on your desktop with versions, settings and the last log lines. It is not sent anywhere; your Windows user name, e-mail addresses and what looks like a password are masked, but read it before you share it. Then [open an issue](https://github.com/KallosLaszlo/game-dev-team/issues/new) and drag the file into it.
+Press **Problem or idea** in the menu on the left (on the start page it is at the bottom). Write down what happened, or choose **An idea** if you have a suggestion, and press **Send**. You need no GitHub account.
+
+- **What is sent:** what you wrote, and the log with versions and settings if you leave the tick. Your Windows user name, e-mail addresses and what looks like a password are masked in it, but it tells what the team worked on. A picture of the window goes along only if you ask for it. **Show me what is sent** shows everything beforehand.
+- **Who gets it:** Kallós László, the maker of this program, in a private GitHub repository, by way of a Cloudflare service. The log, the picture and your contact are deleted by themselves after 90 days; the text you wrote is kept. To have it deleted sooner, send a new report with the number of the old one.
+- **Nothing is sent by itself.**
+
+With a GitHub account you can also [open an issue](https://github.com/KallosLaszlo/game-dev-team/issues/new/choose) here; that page is public.
 
 ---
 

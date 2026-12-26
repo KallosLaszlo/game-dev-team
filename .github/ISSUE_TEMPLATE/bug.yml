@@ -1,0 +1,35 @@
+name: Something does not work
+description: Report a problem. You can write in English, Hungarian or German.
+title: "Bug: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: This page is public. Please leave out names, addresses and passwords.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Mi történt? · Was ist passiert?
+    validations:
+      required: true
+  - type: textarea
+    id: before
+    attributes:
+      label: What did you do before that?
+      description: Mit csináltál előtte? · Was hast du davor gemacht?
+  - type: textarea
+    id: wanted
+    attributes:
+      label: What did you expect instead?
+      description: Mit vártál helyette? · Was hast du stattdessen erwartet?
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The program fills this in when you come from its "Problem or idea" window.
+  - type: textarea
+    id: log
+    attributes:
+      label: Log and pictures
+      description: Drag the text file from your desktop or a picture into this field. Read the file before you share it.
