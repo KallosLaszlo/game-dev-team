@@ -346,6 +346,8 @@ Nem kell semmit leállítanod. Ha egy parancs beragad egy csapattagnál, a csapa
 
 Nyomd meg bal oldalt a menüben a **Hiba vagy javaslat** sort (a kezdőlapon alul van). Írd le, mi történt, vagy válaszd a **Javaslat** gombot, ha ötleted van, aztán nyomd meg a **Küldés** gombot. GitHub-fiók nem kell hozzá.
 
+![A Hiba vagy javaslat ablak: mi történt, mit csináltál előtte, és menjen-e vele a napló és egy kép](images/hu/report.png)
+
 - **Mi megy el:** amit leírtál, és ha a pipát meghagyod, a napló a verziókkal és a beállításokkal. Ebben a Windows-felhasználóneved, az e-mail címek és a jelszónak látszó részek helyén jelölés van, de benne van, min dolgozott a csapat. Kép az ablakról csak akkor megy, ha kéred. A **Megnézem, mi megy el** gomb előre megmutat mindent.
 - **Ki kapja meg:** Kallós László, a program készítője, egy zárt GitHub-tárolóban, a Cloudflare szolgáltatásán át. A napló, a kép és az elérhetőséged 90 nap után magától törlődik, a leírt szöveg megmarad. Ha előbb töröltetnéd, küldj egy új jelentést a régi számával.
 - **Magától semmi nem megy el.**

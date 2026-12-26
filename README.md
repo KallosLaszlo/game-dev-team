@@ -346,6 +346,8 @@ You do not have to stop anything. When a command hangs, the team asks the member
 
 Press **Problem or idea** in the menu on the left (on the start page it is at the bottom). Write down what happened, or choose **An idea** if you have a suggestion, and press **Send**. You need no GitHub account.
 
+![The window for a problem or an idea: what happened, what you did before, and whether the log and a picture go along](images/en/report.png)
+
 - **What is sent:** what you wrote, and the log with versions and settings if you leave the tick. Your Windows user name, e-mail addresses and what looks like a password are masked in it, but it tells what the team worked on. A picture of the window goes along only if you ask for it. **Show me what is sent** shows everything beforehand.
 - **Who gets it:** Kallós László, the maker of this program, in a private GitHub repository, by way of a Cloudflare service. The log, the picture and your contact are deleted by themselves after 90 days; the text you wrote is kept. To have it deleted sooner, send a new report with the number of the old one.
 - **Nothing is sent by itself.**
