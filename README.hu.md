@@ -197,6 +197,8 @@ A „legújabb” mindig a család legújabb modellje: ha kijön egy új, nyomd 
 
 **Minden új feladat tiszta lappal indul.** Mielőtt egy csapattag olyan feladatot kap, amelynek nincs köze az előzőhöz, a program kiüríti a beszélgetését, így a régi munka nem zavarja meg, és a keretedet sem fogyasztja. Ha a csapatvezető ugyanahhoz a munkához küldi vissza, megmarad, amit tud.
 
+**Van, aki csak akkor fut, amikor dolga van.** Az összefésülő, a dokumentáló, a Tripo és a hangmérnök magától elindul, amikor a csapatvezető feladatot ad neki, külön lapon a Herdr ablakában, és két perccel a munkája után bezárul. A fő lap áttekinthető marad, és addig nem foglal memóriát, amíg nincs dolga. A Csapat oldalon mindegyiknél megválaszthatod: *csak ha kell* vagy *mindig fut*.
+
 **Akkor is módosíthatsz, amikor a csapat fut.** Mentés után csak azok a csapattagok indulnak újra, akiket a változás érint. Aki épp dolgozik, befejezi a feladatát, és a következőnél vált át. A csapatvezető akkor vált át, amikor senkinek nincs feladata, és a beszélgetésed megmarad. Ha rá várni kell, az áttekintésen egy üzenet és egy gomb jelzi.
 
 Minden más a **részletes beállításokban** van (a Kiegészítők lapról nyílik): a csapattagok mappái, a csapat nyelve, a dokumentáció és a többi.

@@ -197,6 +197,8 @@ On the **Team** page you switch on the members you need, choose their models and
 
 **Every new task starts with a clean head.** Before a member gets a task that has nothing to do with its last one, its conversation is emptied, so old work does not confuse it and does not use up your plan. When the lead sends it back to the same work, it keeps what it knows.
 
+**Some members run only while they have work.** The merger, the documentation writer, Tripo and the sound engineer start by themselves when the lead gives them a task, in a tab of their own in the Herdr window, and close two minutes after they have finished. The main tab stays clear, and they take no memory while there is nothing to do. On the Team page you can choose for each of them: *when needed* or *always runs*.
+
 **You can change the team while it runs.** After you save, only the members the change concerns start again. A member that is working finishes its task and changes with the next one. The lead changes when nobody has a task, and your conversation is kept. If you have to wait for that, the overview shows a note and a button.
 
 The **detailed settings** (on the Extras page) hold the rest: folders of the members, language of the team, documentation and more.
