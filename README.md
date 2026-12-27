@@ -253,7 +253,7 @@ The sound engineer turns the dialogue of your game into speech and makes sound e
 
 Then tell the lead who should speak, for example: "Give the old miner a voice!"
 
-- You get two or three samples for every character, and you choose. The button **Listen to the voices** on the Extras page plays the samples and the finished lines.
+- You get two or three samples for every character, and you choose. The button **Listen to the recordings** on the Extras page opens one page where you can play everything: the samples, the finished lines, the sound effects and the music.
 - Only new and changed lines are recorded; the finished ones do not cost anything again.
 - Before a larger batch (more than 2,000 characters) the team tells you how much it needs, and waits for your yes.
 - It does not imitate real people or characters from other works.

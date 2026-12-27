@@ -253,7 +253,7 @@ A hangmérnök a játékod párbeszédeiből beszédet készít, és hangeffekte
 
 Ezután írd meg a csapatvezetőnek, ki szólaljon meg, például: „Adj hangot az öreg bányásznak!”
 
-- Szereplőnként két-három mintát kapsz, és te választasz. A mintákat és a kész mondatokat a Kiegészítők lapon a **Hangok meghallgatása** gombbal hallgathatod meg.
+- Szereplőnként két-három mintát kapsz, és te választasz. A Kiegészítők lapon a **Hangok meghallgatása** gomb egyetlen oldalt nyit meg, ahol mindent lejátszhatsz: a mintákat, a kész mondatokat, a hanghatásokat és a zenéket.
 - Csak az új és a megváltozott mondatokat veszi fel, a készek nem kerülnek újra pénzbe.
 - Nagyobb adag előtt (2000 karakter fölött) a csapat megmondja, mennyi kell hozzá, és megvárja, hogy rábólints.
 - Valódi embereket és más művek szereplőit nem utánozza.
