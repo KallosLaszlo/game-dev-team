@@ -66,14 +66,14 @@ The program suggests a size that fits your plan. A small team can do the same as
 
 ### 6. Say what else you need
 
-![The page of the extras: beginner mode, short answers, Remote Control, code map, story, online part, documentation, 3D models, voices, desktop icon](images/en/extras.png)
+![The page of the extras: beginner mode, short answers, Remote Control, code map, story, online part, documentation, 3D models, voices](images/en/extras.png)
 
 Leave **I am a beginner** ticked if you are new to this: the lead then talks without technical words, asks one thing at a time, and tells you how to try what is finished.
 
 - **Short, concise answers from the lead:** it says what matters and leaves out the long explanations.
 - **A map of the code:** the team finds its way around your game faster, and you can watch the code as a galaxy, see [below](#the-map-of-your-code).
 
-There is also a tick for reaching the lead from the Claude app, see [below](#from-the-claude-app-too). The program installs Blender and connects it to the team, see [below](#blender-the-program-installs-and-connects-it). If your characters should speak, tick **Speech and sound effects (ElevenLabs)**: the next page leads you through it, see [below](#voices-and-sound-effects-elevenlabs).
+**Claude app** is ticked from the start: you reach the lead from your phone too, see [below](#from-the-claude-app-too). The program installs Blender and connects it to the team, see [below](#blender-the-program-installs-and-connects-it). If your characters should speak, tick **Speech and sound effects (ElevenLabs)**: the next page leads you through it, see [below](#voices-and-sound-effects-elevenlabs).
 
 ### 7. Install and start
 
@@ -124,7 +124,7 @@ Open the exe and press **Open** beside your project. On the left you find its fo
 - **Saved states:** save the game or go back to an earlier state, see [below](#something-broke-go-back).
 - **Extras:** Blender, voices, Tripo, the Claude app, the map of the code, and the programs that open together with the team (the game engine, Blender, or any other). The **detailed settings** are here too.
 
-The work is kept when you stop the team, and you go on from there next time. The icon on your desktop starts the team directly.
+The work is kept when you stop the team, and you go on from there next time. The start page of the program lists all your projects and starts each of them with one click.
 
 If you like it darker, press **Dark look** at the bottom left.
 

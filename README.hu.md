@@ -66,14 +66,14 @@ A program az előfizetésedhez ajánl egy méretet. A kis csapat ugyanazt tudja,
 
 ### 6. Mondd meg, mi kell még
 
-![Kiegészítők: kezdő mód, rövid válaszok, Remote Control, kódtérkép, történet, online rész, dokumentáció, 3D modellek, hangok, asztali ikon](images/hu/extras.png)
+![Kiegészítők: kezdő mód, rövid válaszok, Remote Control, kódtérkép, történet, online rész, dokumentáció, 3D modellek, hangok](images/hu/extras.png)
 
 Ha most ismerkedsz ezzel, hagyd bepipálva a **Kezdő vagyok** sort: a csapatvezető így szakszavak nélkül beszél, egyszerre egy dolgot kérdez, és elmondja, hogyan próbálhatod ki, ami elkészült.
 
 - **Rövid, tömör válaszok a csapatvezetőtől:** a lényeget mondja, hosszú magyarázat nélkül.
 - **A kód térképe:** a csapat gyorsabban eligazodik a játékodban, te pedig csillagrendszerként nézheted a kódot, lásd [lent](#a-kódod-térképe).
 
-Külön pipával a csapatvezetőt a Claude appból is eléred, lásd [lent](#a-claude-appból-is). A Blendert a program telepíti és köti össze a csapattal, lásd [lent](#blender-a-program-telepíti-és-összeköti). Ha azt szeretnéd, hogy a szereplőid megszólaljanak, pipáld be a **Beszéd és hangeffektek (ElevenLabs)** sort: a következő lap végigvezet rajta, lásd [lent](#beszéd-és-hangeffektek-elevenlabs).
+A **Claude app** alapból be van pipálva: a csapatvezetőt a telefonodról is eléred, lásd [lent](#a-claude-appból-is). A Blendert a program telepíti és köti össze a csapattal, lásd [lent](#blender-a-program-telepíti-és-összeköti). Ha azt szeretnéd, hogy a szereplőid megszólaljanak, pipáld be a **Beszéd és hangeffektek (ElevenLabs)** sort: a következő lap végigvezet rajta, lásd [lent](#beszéd-és-hangeffektek-elevenlabs).
 
 ### 7. Telepítés és indítás
 
@@ -124,7 +124,7 @@ Nyisd meg az exét, és nyomd meg a projekted mellett a **Megnyitás** gombot. B
 - **Mentések:** elmented a játékot, vagy visszaállsz egy korábbi állapotra, lásd [lent](#valami-elromlott-állj-vissza).
 - **Kiegészítők:** Blender, hangok, Tripo, a Claude app, a kód térképe és a csapattal együtt nyíló programok (a játékmotor, a Blender vagy bármi más). Itt vannak a **részletes beállítások** is.
 
-Ha leállítod a csapatot, a munka megmarad, legközelebb onnan folytatjátok. Az asztali ikon közvetlenül a csapatot indítja.
+Ha leállítod a csapatot, a munka megmarad, legközelebb onnan folytatjátok. A program kezdőlapján minden projekted ott van, és egy kattintással indul.
 
 Ha sötétebben szereted, bal oldalt lent nyomd meg a **Sötét felület** gombot.
 
