@@ -105,7 +105,9 @@ For a large new topic the lead can write a finished question for another AI (Gem
 
 ### Things only you can judge
 
-How something looks, sounds or feels, the team cannot tell. When such work is finished, it appears under *For you to try* on the page of your project, with one sentence about what to do and what to watch for. Press *OK*, or *Not right...* and write what is wrong: the lead gets it.
+How something looks, sounds or feels, the team cannot tell. When such work is finished, it appears under **To try** in the menu of your project, with one sentence about what to do and what to watch for. Press *OK*, or *Not right...* and write what is wrong: the lead gets it. A number in the menu shows how many things wait for you.
+
+![The list of things to try](images/en/try.png)
 
 ### You need the computer yourself
 
