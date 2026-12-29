@@ -93,6 +93,26 @@ Write as you would to a person. Some first sentences:
 - "I want to make a game but do not know what kind yet. Ask me questions and give me three ideas!"
 - "Look through my game and tell me in short what is finished and what is missing."
 
+### Show it in a video
+
+Some things are easier to show than to describe. Record them (Windows: **Win+Alt+R**), then press *Extras → Pictures from a video → Choose a video* on the page of your project, or write the path of the file to the lead: "Somewhere in this video the enemy gets stuck: when does it begin, and why?"
+
+The lead looks at a few sheets of small pictures from the whole video first, and goes closer only where something happens, down to every second. That way an hour of video costs few tokens. The pictures are made by Windows itself, nothing has to be installed; videos in HEVC, AV1 or VP9 need a video extension from the Microsoft Store. The program does not download from YouTube, because its terms do not allow that; your own videos can be downloaded in YouTube Studio.
+
+### A second opinion
+
+For a large new topic the lead can write a finished question for another AI (Gemini, ChatGPT or whatever you use). You paste it there and bring the answer back; the lead checks it and tells you what it takes over. It asks you once whether you want this.
+
+### Things only you can judge
+
+How something looks, sounds or feels, the team cannot tell. When such work is finished, it appears under *For you to try* on the page of your project, with one sentence about what to do and what to watch for. Press *OK*, or *Not right...* and write what is wrong: the lead gets it.
+
+### You need the computer yourself
+
+The engine, builds and tests take a lot of power. The members take turns with them, so that the computer can cope. If you want to play or need the whole computer for a while, press *I want to play now* on the page of your project. What runs is finished, and nothing new of that kind starts until you press *Go on*, or for four hours at most.
+
+### Good requests
+
 Good requests are small and say what you want to see: "the enemy should stop when it reaches a wall" works better than "make the enemies better".
 
 ### From the Claude app too
@@ -299,7 +319,7 @@ The members change files and run commands in the folder of your project without 
 
 ### Is my game uploaded anywhere?
 
-The program itself uploads nothing. The agents are Claude Code sessions, so what they read of your project goes to Anthropic, as with any use of Claude Code. If you use the sound engineer, the lines to be spoken and the descriptions of the sounds go to ElevenLabs; with Tripo, the descriptions and pictures of the models go to Tripo.
+The program itself uploads nothing. The agents are Claude Code sessions, so what they read of your project goes to Anthropic, as with any use of Claude Code. If you use the sound engineer, the lines to be spoken and the descriptions of the sounds go to ElevenLabs; with Tripo, the descriptions and pictures of the models go to Tripo. A video you show stays on your computer, only the pictures the lead looks at go to Anthropic. A question for another AI goes there only when you paste it there yourself.
 
 ### Whose work is in the program?
 
@@ -339,6 +359,8 @@ Wait until your plan renews, or work with a smaller team. The page of your proje
 The exe looks for one when it starts, and at most once an hour while you are using it. It tells you when there is one and replaces itself at the press of a button. On the page of a project it then offers to update the files of the team too. You do not have to stop a running team for that.
 
 **Claude Code** gets new versions too. When you start the team and there is one, the program asks whether to install it first. Close every other window of Claude Code before that: Windows does not replace a program that is running.
+
+If your project has a script or a rule of its own for something the program can do by itself now, the lead notices it at the next start, tells you, and asks which one stays. It changes nothing before you answer.
 
 ### A team member is stuck
 
